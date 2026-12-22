@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Accedi (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[884px] flex flex-col justify-between p-4" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- COLLAPSED BRAND HEADER -->
+  <header class="pt-4 pb-2 flex items-center justify-center gap-2.5">
+    <span class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+        <circle cx="12" cy="12" r="3" fill="#00B4D8"></circle>
+      </svg>
+    </span>
+    <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Klimatica Admin</span>
+  </header>
+
+  <!-- FULL-WIDTH LOGIN CARD -->
+  <main class="my-auto py-4">
+    <div class="bg-surface rounded-lg border border-outline-subtle p-5 shadow-sm flex flex-col gap-4">
+      <div>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Accedi al gestionale</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted mt-1">Area riservata ad amministratori e ufficio</p>
+      </div>
+
+      <form class="flex flex-col gap-4" onsubmit="return false;">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-subtle absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">mail</span>
+            <input type="email" placeholder="nome@klimatica.it" class="w-full min-h-[48px] pl-10 pr-4 rounded-md bg-surface-subtle border border-outline-subtle text-body-md text-on-surface focus:border-primary focus:ring-0">
+          </div>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-subtle absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">lock</span>
+            <input type="password" placeholder="••••••••" class="w-full min-h-[48px] pl-10 pr-12 rounded-md bg-surface-subtle border border-outline-subtle text-body-md text-on-surface focus:border-primary focus:ring-0">
+            <button type="button" aria-label="Mostra password" class="w-12 h-12 absolute right-0 top-1/2 -translate-y-1/2 flex items-center justify-center text-on-surface-subtle">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex items-center justify-between gap-2">
+          <label class="flex items-center gap-2 min-h-[48px]">
+            <input type="checkbox" checked class="w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Ricordami</span>
+          </label>
+          <a href="#" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Password dimenticata?</a>
+        </div>
+
+        <div class="rounded-md bg-surface-subtle border border-outline-subtle px-3 py-2.5 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-5 h-5 rounded-sm bg-success-tint text-on-success-tint flex items-center justify-center">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Verifica di sicurezza OK</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Turnstile</span>
+        </div>
+
+        <button type="submit" class="w-full min-h-[48px] rounded-md bg-primary text-on-primary font-label text-label-lg shadow-sm">
+          Accedi
+        </button>
+      </form>
+
+      <div class="flex items-center justify-center gap-1.5 text-on-surface-subtle">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Connessione protetta · Accesso registrato</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center pb-3 flex flex-col gap-2">
+    <a href="#" data-design-text-token="label-md" class="font-label text-label-md text-primary">Sei un tecnico? Accedi all&#39;app Staff →</a>
+    <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">© Klimatica S.r.l.</p>
+  </footer>
+
+
+</body></html>

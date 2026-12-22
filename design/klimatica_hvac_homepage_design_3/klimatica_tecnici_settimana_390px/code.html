@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Settimana</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'on-navy': '#FFFFFF',
+        'navy-elevated': '#101C2E',
+        'navy-surface': '#16243A',
+        'navy-border': '#253144',
+        'cool-blue': '#2E8BFF',
+        'cool-blue-tint': '#ECF0FF',
+        'cool-blue-deep': '#005DB7',
+        'on-cool-blue-deep': '#FFFFFF',
+        'warm-orange': '#FF7A1A',
+        'warm-orange-tint': '#FFEDE5',
+        'warm-orange-deep': '#9C4500',
+        'on-warm-orange-deep': '#FFFFFF',
+        'pronto-red': '#E11D48',
+        'on-pronto-red': '#FFFFFF',
+        'white': '#FFFFFF',
+        'light-gray': '#F3F5F8',
+        'surface': '#FFFFFF',
+        'on-surface': '#0A1628',
+        'surface-container': '#F3F5F8',
+        'on-surface-container': '#0A1628',
+        'surface-container-high': '#E6EBF2',
+        'on-surface-variant': '#3C475B',
+        'outline': '#6C778E',
+        'outline-variant': '#DDE2F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning-container': '#FFEDE5',
+        'on-warning-container': '#773300',
+        'neutral-container': '#ECF0FF',
+        'on-neutral-container': '#3C475B',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'on-status-ok-bg': '#14532D',
+        'status-low': '#F59E0B',
+        'status-low-bg': '#FEF3C7',
+        'on-status-low-bg': '#78350F',
+        'status-out': '#DC2626',
+        'on-status-out': '#FFFFFF',
+        'status-out-bg': '#FEE2E2',
+        'on-status-out-bg': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container text-on-surface font-body antialiased min-h-[884px] flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- PUSH NOTIFICATION BANNER AT TOP -->
+  <div role="alert" class="bg-status-out text-on-status-out px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+    <div class="flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">emergency</span>
+      <div>
+        <p class="font-headline text-label-lg">Nuovo Pronto Intervento assegnato</p>
+        <p class="text-label-sm text-on-status-out">16:00, Cerese (MN) · Tocca per aprire</p>
+      </div>
+    </div>
+    <a href="#job-detail" class="min-h-[48px] px-3 flex items-center font-headline text-label-sm underline shrink-0">Apri</a>
+  </div>
+
+  <!-- HEADER -->
+  <header class="bg-surface border-b border-outline-variant px-gutter-md py-gutter-md flex items-center justify-between">
+    <div>
+      <h1 class="font-headline text-headline-lg-mobile text-on-surface">Settimana 51</h1>
+      <p class="text-body-sm text-on-surface-variant">14 – 19 Dicembre · 19 interventi totali</p>
+    </div>
+    <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-sm">Luca B.</span>
+  </header>
+
+  <!-- COMPACT WEEK VIEW WITH JOB COUNTS PER DAY -->
+  <main class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+    <!-- Lunedì 14 (Today) -->
+    <a href="#oggi" class="bg-surface border-2 border-cool-blue-deep rounded-xl p-gutter-md flex items-center justify-between min-h-[64px] shadow-sm">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Lunedì 14 Dic <span class="text-cool-blue-deep text-label-sm ml-1">· Oggi</span></p>
+        <p class="text-body-sm text-on-surface-variant">1 Installazione · 1 Manutenzione · 1 Pronto Int. · +1 Cerese</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-lg tabular-nums">5</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Martedì 15 -->
+    <a href="#mar" class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between min-h-[64px]">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Martedì 15 Dic</p>
+        <p class="text-body-sm text-on-surface-variant">2 Installazioni · 1 Riparazione</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-lg tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Mercoledì 16 -->
+    <a href="#mer" class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between min-h-[64px]">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Mercoledì 16 Dic</p>
+        <p class="text-body-sm text-on-surface-variant">3 Manutenzioni · 1 Sopralluogo</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-lg tabular-nums">4</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Giovedì 17 -->
+    <a href="#gio" class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between min-h-[64px]">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Giovedì 17 Dic</p>
+        <p class="text-body-sm text-on-surface-variant">2 Installazioni · 1 Riparazione</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-lg tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Venerdì 18 -->
+    <a href="#ven" class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between min-h-[64px]">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Venerdì 18 Dic</p>
+        <p class="text-body-sm text-on-surface-variant">2 Manutenzioni · 1 Installazione</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-lg tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Sabato 19 -->
+    <a href="#sab" class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center justify-between min-h-[64px]">
+      <div>
+        <p class="font-headline text-title-md text-on-surface">Sabato 19 Dic</p>
+        <p class="text-body-sm text-on-surface-variant">Turno reperibilità mattino</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="px-gutter-sm py-1 rounded-full bg-surface-container border border-outline-variant font-headline text-label-lg tabular-nums">1</span>
+        <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+  </main>
+
+  <!-- BOTTOM TAB BAR -->
+  <nav aria-label="Navigazione principale" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-variant grid grid-cols-4 h-20 px-gutter-xs">
+    <a href="#oggi" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-on-surface-variant">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">today</span>
+      <span class="text-label-sm">Oggi</span>
+    </a>
+    <a href="#settimana" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-cool-blue-deep font-headline">
+      <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+      <span class="text-label-sm">Settimana</span>
+    </a>
+    <a href="#magazzino" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-on-surface-variant">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+      <span class="text-label-sm">Magazzino</span>
+    </a>
+    <a href="#profilo" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-on-surface-variant">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+      <span class="text-label-sm">Profilo</span>
+    </a>
+  </nav>
+
+
+
+</body></html>

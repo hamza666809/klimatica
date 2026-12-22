@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Planning</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'on-navy': '#FFFFFF',
+        'navy-elevated': '#101C2E',
+        'navy-surface': '#16243A',
+        'navy-border': '#253144',
+        'cool-blue': '#2E8BFF',
+        'cool-blue-tint': '#ECF0FF',
+        'cool-blue-deep': '#005DB7',
+        'on-cool-blue-deep': '#FFFFFF',
+        'warm-orange': '#FF7A1A',
+        'warm-orange-tint': '#FFEDE5',
+        'warm-orange-deep': '#9C4500',
+        'on-warm-orange-deep': '#FFFFFF',
+        'pronto-red': '#E11D48',
+        'on-pronto-red': '#FFFFFF',
+        'white': '#FFFFFF',
+        'light-gray': '#F3F5F8',
+        'surface': '#FFFFFF',
+        'on-surface': '#0A1628',
+        'surface-container': '#F3F5F8',
+        'on-surface-container': '#0A1628',
+        'surface-container-high': '#E6EBF2',
+        'on-surface-variant': '#3C475B',
+        'outline': '#6C778E',
+        'outline-variant': '#DDE2F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning-container': '#FFEDE5',
+        'on-warning-container': '#773300',
+        'neutral-container': '#ECF0FF',
+        'on-neutral-container': '#3C475B',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'on-status-ok-bg': '#14532D',
+        'status-low': '#F59E0B',
+        'status-low-bg': '#FEF3C7',
+        'on-status-low-bg': '#78350F',
+        'status-out': '#DC2626',
+        'on-status-out': '#FFFFFF',
+        'status-out-bg': '#FEE2E2',
+        'on-status-out-bg': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container text-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- LEFT SIDEBAR (IDENTICAL SHELL) -->
+  <aside class="w-64 shrink-0 bg-navy text-on-navy border-r border-navy-border min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="#panoramica" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded-md bg-gradient-to-br from-cool-blue to-warm-orange flex items-center justify-center text-on-navy shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">thermostat</span>
+        </span>
+        <div>
+          <span class="font-headline text-title-md text-on-navy block leading-tight">Klimatica</span>
+          <span class="text-label-sm text-on-navy/65">Admin · MN / VR</span>
+        </div>
+      </a>
+
+      <nav aria-label="Menu gestionale" class="flex flex-col gap-gutter-xs">
+        <a href="#panoramica" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Panoramica</span>
+        </a>
+        <a href="#magazzino" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+          <span>Magazzino</span>
+        </a>
+        <a href="#interventi" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">build</span>
+          <span>Interventi</span>
+        </a>
+        <a href="#planning" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+          <span>Planning</span>
+        </a>
+        <a href="#lead" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">group_add</span>
+          <span>Lead</span>
+        </a>
+        <a href="#offerte" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span>
+          <span>Offerte</span>
+        </a>
+        <a href="#staff" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span>
+          <span>Staff</span>
+        </a>
+        <a href="#impostazioni" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface hover:text-on-navy text-body-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Impostazioni</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-lg border-t border-navy-border">
+      <div class="bg-navy-surface border border-navy-border rounded-md p-gutter-sm flex items-center gap-gutter-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-status-ok shrink-0"></span>
+        <div>
+          <p class="text-label-sm text-on-navy">Sincronizzazione sito</p>
+          <p class="text-label-sm text-on-navy/65">Aggiornato 1 min fa</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT SHELL -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- TOP BAR (IDENTICAL SHELL) -->
+    <header class="h-16 bg-surface border-b border-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-lg shrink-0">
+      <div class="relative flex-1 max-w-md">
+        <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+        <input type="search" placeholder="Cerca prodotti, interventi, clienti, codici…" aria-label="Ricerca globale" class="w-full pl-10 pr-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container text-body-sm text-on-surface focus:border-cool-blue focus:ring-cool-blue">
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center gap-gutter-xs bg-surface-container border border-outline-variant rounded-full px-gutter-sm py-1">
+          <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">location_on</span>
+          <select aria-label="Seleziona sede" class="border-0 bg-transparent text-label-sm text-on-surface font-headline pr-6 py-0.5 focus:ring-0">
+            <option selected>Tutte le sedi</option>
+            <option>Mantova</option>
+            <option>Verona</option>
+          </select>
+        </div>
+
+        <button type="button" aria-label="3 notifiche non lette" class="relative w-10 h-10 rounded-full border border-outline-variant bg-surface flex items-center justify-center text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+          <span class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-status-out text-on-status-out text-label-sm font-headline flex items-center justify-center tabular-nums">3</span>
+        </button>
+
+        <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-outline-variant">
+          <div class="w-9 h-9 rounded-full bg-navy text-on-navy font-headline text-label-sm flex items-center justify-center">ML</div>
+          <div class="leading-tight">
+            <p class="font-headline text-label-sm text-on-surface">Marco Landi</p>
+            <p class="text-label-sm text-on-surface-variant">Amministratore</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- PLANNING CONTENT -->
+    <main class="p-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Header & Legend -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-md text-on-surface">Planning settimanale tecnici</h1>
+          <p class="text-body-sm text-on-surface-variant">14 – 18 Dicembre 2026 · <span class="text-cool-blue-deep font-headline">Trascina un blocco per riassegnare orario o tecnico</span></p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs bg-surface border border-outline-variant rounded-full px-gutter-sm py-1 text-label-sm">
+            <button type="button" aria-label="Settimana precedente" class="p-1 hover:bg-surface-container rounded-full"><span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span></button>
+            <span class="font-headline px-1">Settimana 51</span>
+            <button type="button" aria-label="Settimana successiva" class="p-1 hover:bg-surface-container rounded-full"><span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span></button>
+          </div>
+          <button type="button" onclick="toggleNewJobModal()" class="px-gutter-md py-gutter-xs rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-lg hover:opacity-95">+ Nuovo intervento</button>
+        </div>
+      </div>
+
+      <!-- Color Legend -->
+      <div class="flex items-center gap-gutter-lg text-label-sm">
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-cool-blue-deep"></span>Installazione</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-status-low"></span>Riparazione</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-status-ok"></span>Manutenzione</span>
+        <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-status-out"></span>Pronto Intervento</span>
+      </div>
+
+      <!-- WEEKLY CALENDAR GRID (1 COLUMN PER TECHNICIAN) -->
+      <section class="bg-surface border border-outline-variant rounded-lg overflow-hidden shadow-sm">
+        <!-- Technician Headers -->
+        <div class="grid grid-cols-12 border-b border-outline-variant bg-surface-container">
+          <div class="col-span-2 p-gutter-md font-headline text-label-lg text-on-surface-variant border-r border-outline-variant">Giorno</div>
+          <div class="col-span-10 grid grid-cols-4 divide-x divide-outline-variant">
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Marco R.</span>
+              <span class="text-label-sm text-on-surface-variant">Mantova</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Luca B.</span>
+              <span class="text-label-sm text-on-surface-variant">Verona</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Ahmed K.</span>
+              <span class="text-label-sm text-on-surface-variant">Mantova</span>
+            </div>
+            <div class="p-gutter-md flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">Giulia T.</span>
+              <span class="text-label-sm text-on-surface-variant">Verona</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lun 14 -->
+        <div class="grid grid-cols-12 border-b border-outline-variant">
+          <div class="col-span-2 p-gutter-md border-r border-outline-variant bg-surface-container/40">
+            <p class="font-headline text-title-md text-on-surface">Lun 14</p>
+            <p class="text-label-sm text-on-surface-variant">6 interventi</p>
+          </div>
+          <div class="col-span-10 grid grid-cols-4 divide-x divide-outline-variant">
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-cool-blue-tint border-l-4 border-cool-blue-deep cursor-grab">
+                <p class="font-mono text-label-sm text-cool-blue-deep tabular-nums">08:30 – 12:30</p>
+                <p class="font-headline text-body-sm text-on-surface">Installazione Ariston 24 kW</p>
+                <p class="text-label-sm text-on-surface-variant">Rossi M. · Mantova</p>
+              </div>
+              <div draggable="true" class="p-2.5 rounded-md bg-status-ok-bg border-l-4 border-status-ok cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-ok-bg tabular-nums">14:30 – 16:00</p>
+                <p class="font-headline text-body-sm text-on-status-ok-bg">Manutenzione fumi</p>
+                <p class="text-label-sm text-on-status-ok-bg/80">Curtatone</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-out-bg border-l-4 border-status-out cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-out-bg tabular-nums">09:00 – 11:00</p>
+                <p class="font-headline text-body-sm text-on-status-out-bg">Pronto Intervento Caldaia</p>
+                <p class="text-label-sm text-on-status-out-bg/80">Villafranca (VR)</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-cool-blue-tint border-l-4 border-cool-blue-deep cursor-grab">
+                <p class="font-mono text-label-sm text-cool-blue-deep tabular-nums">08:30 – 13:00</p>
+                <p class="font-headline text-body-sm text-on-surface">Installazione Dual Split</p>
+                <p class="text-label-sm text-on-surface-variant">Castiglione d/S</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-low-bg border-l-4 border-status-low cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-low-bg tabular-nums">10:00 – 12:00</p>
+                <p class="font-headline text-body-sm text-on-status-low-bg">Riparazione scheda unità</p>
+                <p class="text-label-sm text-on-status-low-bg/80">Bussolengo (VR)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mar 15 -->
+        <div class="grid grid-cols-12 border-b border-outline-variant">
+          <div class="col-span-2 p-gutter-md border-r border-outline-variant bg-surface-container/40">
+            <p class="font-headline text-title-md text-on-surface">Mar 15</p>
+            <p class="text-label-sm text-on-surface-variant">5 interventi</p>
+          </div>
+          <div class="col-span-10 grid grid-cols-4 divide-x divide-outline-variant">
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-low-bg border-l-4 border-status-low cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-low-bg tabular-nums">09:00 – 11:30</p>
+                <p class="font-headline text-body-sm text-on-status-low-bg">Riparazione pressostato</p>
+                <p class="text-label-sm text-on-status-low-bg/80">Suzzara (MN)</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-cool-blue-tint border-l-4 border-cool-blue-deep cursor-grab">
+                <p class="font-mono text-label-sm text-cool-blue-deep tabular-nums">08:30 – 13:00</p>
+                <p class="font-headline text-body-sm text-on-surface">Installazione Daikin 12k</p>
+                <p class="text-label-sm text-on-surface-variant">Borgo Roma (VR)</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-ok-bg border-l-4 border-status-ok cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-ok-bg tabular-nums">14:00 – 16:30</p>
+                <p class="font-headline text-body-sm text-on-status-ok-bg">Manutenzione B2B Uffici</p>
+                <p class="text-label-sm text-on-status-ok-bg/80">Porto Mantovano</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-cool-blue-tint border-l-4 border-cool-blue-deep cursor-grab">
+                <p class="font-mono text-label-sm text-cool-blue-deep tabular-nums">09:30 – 14:00</p>
+                <p class="font-headline text-body-sm text-on-surface">Installazione Vaillant 246</p>
+                <p class="text-label-sm text-on-surface-variant">Peschiera d/G</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mer 16 -->
+        <div class="grid grid-cols-12">
+          <div class="col-span-2 p-gutter-md border-r border-outline-variant bg-surface-container/40">
+            <p class="font-headline text-title-md text-on-surface">Mer 16</p>
+            <p class="text-label-sm text-on-surface-variant">4 interventi</p>
+          </div>
+          <div class="col-span-10 grid grid-cols-4 divide-x divide-outline-variant">
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-cool-blue-tint border-l-4 border-cool-blue-deep cursor-grab">
+                <p class="font-mono text-label-sm text-cool-blue-deep tabular-nums">08:30 – 15:00</p>
+                <p class="font-headline text-body-sm text-on-surface">Trial Split Studio Medico</p>
+                <p class="text-label-sm text-on-surface-variant">Mantova Centro</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-ok-bg border-l-4 border-status-ok cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-ok-bg tabular-nums">09:00 – 11:00</p>
+                <p class="font-headline text-body-sm text-on-status-ok-bg">Controllo fumi annuale</p>
+                <p class="text-label-sm text-on-status-ok-bg/80">Legnago (VR)</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-out-bg border-l-4 border-status-out cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-out-bg tabular-nums">11:30 – 13:30</p>
+                <p class="font-headline text-body-sm text-on-status-out-bg">Pronto Intervento Perdita</p>
+                <p class="text-label-sm text-on-status-out-bg/80">Viadana (MN)</p>
+              </div>
+            </div>
+            <div class="p-2 flex flex-col gap-2">
+              <div draggable="true" class="p-2.5 rounded-md bg-status-low-bg border-l-4 border-status-low cursor-grab">
+                <p class="font-mono text-label-sm text-on-status-low-bg tabular-nums">14:30 – 17:00</p>
+                <p class="font-headline text-body-sm text-on-status-low-bg">Riparazione valvola 3 vie</p>
+                <p class="text-label-sm text-on-status-low-bg/80">San Bonifacio (VR)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- "+ NUOVO INTERVENTO" MODAL -->
+  <div id="new-job-modal" class="fixed inset-0 z-50 bg-navy/60 hidden items-center justify-center p-gutter-lg">
+    <div class="bg-surface border border-outline-variant rounded-xl max-w-lg w-full p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <h2 class="font-headline text-title-lg text-on-surface">Nuovo intervento</h2>
+        <button type="button" onclick="toggleNewJobModal()" aria-label="Chiudi" class="w-9 h-9 rounded-full hover:bg-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form class="flex flex-col gap-gutter-sm">
+        <div>
+          <label class="block text-label-sm font-headline text-on-surface mb-1">Cliente</label>
+          <input type="text" placeholder="Es. Mario Rossi" class="w-full rounded-md border border-outline-variant text-body-sm">
+        </div>
+        <div>
+          <label class="block text-label-sm font-headline text-on-surface mb-1">Indirizzo</label>
+          <input type="text" placeholder="Es. Via Roma 14, Mantova" class="w-full rounded-md border border-outline-variant text-body-sm">
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div>
+            <label class="block text-label-sm font-headline text-on-surface mb-1">Tipo</label>
+            <select class="w-full rounded-md border border-outline-variant text-body-sm">
+              <option>Installazione</option>
+              <option>Riparazione</option>
+              <option>Manutenzione</option>
+              <option>Pronto Intervento</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-label-sm font-headline text-on-surface mb-1">Data e ora</label>
+            <input type="datetime-local" value="2026-12-16T09:00" class="w-full rounded-md border border-outline-variant text-body-sm">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div>
+            <label class="block text-label-sm font-headline text-on-surface mb-1">Tecnico assegnato</label>
+            <select class="w-full rounded-md border border-outline-variant text-body-sm">
+              <option>Marco R. (Mantova)</option>
+              <option>Luca B. (Verona)</option>
+              <option>Ahmed K. (Mantova)</option>
+              <option>Giulia T. (Verona)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-label-sm font-headline text-on-surface mb-1">Materiale dal magazzino</label>
+            <select class="w-full rounded-md border border-outline-variant text-body-sm">
+              <option>Mitsubishi MSZ-LN 12k (25 pz)</option>
+              <option>Ariston Clas One 24 kW (17 pz)</option>
+              <option>Vaillant ecoTEC Pure 246 (13 pz)</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-outline-variant mt-gutter-xs">
+          <button type="button" onclick="toggleNewJobModal()" class="px-gutter-md py-gutter-xs rounded-full border border-outline-variant font-headline text-label-sm">Annulla</button>
+          <button type="button" onclick="toggleNewJobModal()" class="px-gutter-lg py-gutter-xs rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-sm">Salva intervento</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function toggleNewJobModal() {
+      const m = document.getElementById('new-job-modal');
+      m.classList.toggle('hidden');
+      m.classList.toggle('flex');
+    }
+  </script>
+
+
+</body></html>

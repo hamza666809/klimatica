@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Settimana</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[884px] pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- PUSH NOTIFICATION BANNER -->
+  <div class="bg-danger text-on-danger px-4 py-3.5 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5">
+      <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">emergency</span>
+      <p data-design-text-token="label-md" class="font-label text-label-md">
+        Nuovo Pronto Intervento assegnato – 16:00, Cerese
+      </p>
+    </div>
+    <a href="#" class="min-h-[40px] px-3 rounded-md bg-surface text-on-danger-tint inline-flex items-center justify-center shrink-0">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Apri</span>
+    </a>
+  </div>
+
+  <!-- HEADER -->
+  <header class="bg-surface border-b border-outline-subtle px-4 py-4 flex items-center justify-between">
+    <div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">14 – 18 Dicembre 2026</p>
+      <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">La tua settimana</h1>
+    </div>
+    <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1.5 rounded-full bg-ice-blue text-primary tabular-nums">18 totali</span>
+  </header>
+
+  <!-- COMPACT WEEK VIEW WITH JOB COUNTS PER DAY -->
+  <main class="px-4 py-5 flex flex-col gap-3">
+    <!-- Lunedì (Active today) -->
+    <a href="#" class="bg-surface rounded-lg border-2 border-primary p-4 flex items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-md bg-primary text-on-primary flex flex-col items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">LUN</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md tabular-nums">14</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Oggi · Mantova e Verona</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">1 Installazione · 1 Manutenzione · 2 Urgenti</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-1 rounded-full bg-ice-blue text-primary tabular-nums">5</span>
+        <span class="material-symbols-outlined text-primary" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Martedì -->
+    <a href="#" class="bg-surface rounded-lg border border-outline-subtle p-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-md bg-surface-subtle text-on-surface flex flex-col items-center justify-center shrink-0 border border-outline-subtle">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">MAR</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md tabular-nums">15</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Verona Centro &amp; Borgo Trento</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">2 Installazioni · 2 Manutenzioni</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface tabular-nums">4</span>
+        <span class="material-symbols-outlined text-on-surface-subtle" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Mercoledì -->
+    <a href="#" class="bg-surface rounded-lg border border-outline-subtle p-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-md bg-surface-subtle text-on-surface flex flex-col items-center justify-center shrink-0 border border-outline-subtle">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">MER</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md tabular-nums">16</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Villafranca &amp; Legnago</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">1 Installazione · 2 Riparazioni</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-subtle" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Giovedì -->
+    <a href="#" class="bg-surface rounded-lg border border-outline-subtle p-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-md bg-surface-subtle text-on-surface flex flex-col items-center justify-center shrink-0 border border-outline-subtle">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">GIO</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md tabular-nums">17</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">San Zeno &amp; Bussolengo</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">2 Installazioni · 1 Manutenzione</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-subtle" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+
+    <!-- Venerdì -->
+    <a href="#" class="bg-surface rounded-lg border border-outline-subtle p-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-md bg-surface-subtle text-on-surface flex flex-col items-center justify-center shrink-0 border border-outline-subtle">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">VEN</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md tabular-nums">18</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Mantova &amp; Curtatone</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">1 Installazione · 2 Manutenzioni</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <span data-design-text-token="label-md" class="font-label text-label-md px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface tabular-nums">3</span>
+        <span class="material-symbols-outlined text-on-surface-subtle" aria-hidden="true">chevron_right</span>
+      </div>
+    </a>
+  </main>
+
+  <!-- BOTTOM TAB BAR -->
+  <nav aria-label="Navigazione app" class="fixed bottom-0 inset-x-0 z-40 bg-surface border-t border-outline-subtle px-2 py-1.5 grid grid-cols-4 gap-1">
+    <a href="#" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-md text-on-surface-muted">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">today</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Oggi</span>
+    </a>
+    <a href="#" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-md bg-ice-blue text-primary">
+      <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Settimana</span>
+    </a>
+    <a href="#" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-md text-on-surface-muted">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">inventory_2</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Magazzino</span>
+    </a>
+    <a href="#" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-md text-on-surface-muted">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Profilo</span>
+    </a>
+  </nav>
+
+
+</body></html>

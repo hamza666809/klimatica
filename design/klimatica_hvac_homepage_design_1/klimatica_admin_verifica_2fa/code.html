@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Verifica in due passaggi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] grid grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- LEFT BRAND PANEL -->
+    <aside class="col-span-6 bg-primary text-on-primary p-12 flex flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-md bg-surface text-primary flex items-center justify-center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="12" cy="12" r="3" fill="#00B4D8"></circle>
+          </svg>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Klimatica</span>
+      </div>
+
+      <div class="flex flex-col gap-6 max-w-lg">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary text-balance">
+          Gestionale Klimatica – Magazzino, interventi e lead in un unico posto
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-ice-blue">
+          Autenticazione a due fattori attiva per proteggere i dati clienti e il magazzino di Mantova e Verona.
+        </p>
+      </div>
+
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-ice-blue">© Klimatica S.r.l.</p>
+    </aside>
+
+    <!-- RIGHT 2FA CARD -->
+    <main class="col-span-6 flex items-center justify-center p-12 bg-surface-subtle">
+      <div class="w-full max-w-[440px] bg-surface rounded-lg border border-outline-subtle p-8 shadow-[0_12px_40px_rgba(15,23,42,0.06)] flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <div class="w-12 h-12 rounded-md bg-ice-blue text-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+          </div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">Verifica in due passaggi</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+            Inserisci il codice dall&#39;app di autenticazione
+          </p>
+        </div>
+
+        <!-- 6 Separate Digit Boxes -->
+        <div class="grid grid-cols-6 gap-2.5" role="group" aria-label="Codice 2FA a 6 cifre">
+          <input type="text" maxlength="1" value="4" inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-primary font-headline text-headline-sm text-on-surface tabular-nums focus:ring-0">
+          <input type="text" maxlength="1" value="8" inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-primary font-headline text-headline-sm text-on-surface tabular-nums focus:ring-0">
+          <input type="text" maxlength="1" value="2" inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-primary font-headline text-headline-sm text-on-surface tabular-nums focus:ring-0">
+          <input type="text" maxlength="1" value inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-outline-subtle font-headline text-headline-sm text-on-surface tabular-nums focus:border-primary focus:ring-0">
+          <input type="text" maxlength="1" value inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-outline-subtle font-headline text-headline-sm text-on-surface tabular-nums focus:border-primary focus:ring-0">
+          <input type="text" maxlength="1" value inputmode="numeric" class="h-14 text-center rounded-md bg-surface-subtle border border-outline-subtle font-headline text-headline-sm text-on-surface tabular-nums focus:border-primary focus:ring-0">
+        </div>
+
+        <label class="flex items-center gap-2.5 cursor-pointer select-none">
+          <input type="checkbox" checked class="w-4 h-4 rounded-sm border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Considera attendibile questo dispositivo per 30 giorni</span>
+        </label>
+
+        <button type="button" class="w-full min-h-[48px] rounded-md bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg shadow-sm">
+          Verifica
+        </button>
+
+        <p class="text-center">
+          <a href="#" data-design-text-token="label-sm" class="font-label text-label-sm text-primary hover:underline">Non ricevi il codice? Usa un codice di backup</a>
+        </p>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

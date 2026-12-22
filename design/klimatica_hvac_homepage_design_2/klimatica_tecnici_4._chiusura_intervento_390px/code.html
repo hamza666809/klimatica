@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Chiusura Intervento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FAF6F0',
+        'on-warm-cream': '#2B2B2B',
+        'sand': '#EADBC8',
+        'on-sand': '#2B2B2B',
+        'sand-soft': '#FEEEDB',
+        'sand-border': '#D3C4B2',
+        'surface-warm-white': '#FEFCF9',
+        'surface-cream-soft': '#F4F0EA',
+        'deep-teal': '#1F4E5F',
+        'on-deep-teal': '#FFFFFF',
+        'teal-dark': '#003545',
+        'on-teal-dark': '#FFFFFF',
+        'teal-soft': '#DFF4FF',
+        'on-teal-soft': '#001F29',
+        'teal-mid': '#376476',
+        'terracotta-orange': '#E2683C',
+        'on-terracotta': '#390C00',
+        'terracotta-soft': '#FFEDE8',
+        'on-terracotta-soft': '#5C1900',
+        'terracotta-dark': '#832700',
+        'charcoal-text': '#2B2B2B',
+        'text-muted': '#5F5E5E',
+        'whatsapp-green': '#1E7E45',
+        'on-whatsapp': '#FFFFFF',
+        'star-amber': '#B45309',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'status-ok-text': '#15803D',
+        'status-warn': '#F59E0B',
+        'status-warn-bg': '#FEF3C7',
+        'status-warn-text': '#92400E',
+        'status-err': '#DC2626',
+        'status-err-bg': '#FEE2E2',
+        'status-err-text': '#B91C1C',
+        'status-info': '#2563EB',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1D4ED8',
+        'admin-bg': '#F8FAFC',
+        'admin-surface': '#FFFFFF',
+        'admin-border': '#E2E8F0',
+        'admin-muted': '#64748B',
+        'dark-bg': '#0F172A',
+        'dark-surface': '#1E293B',
+        'dark-border': '#334155',
+        'dark-text': '#F8FAFC',
+        'dark-muted': '#94A3B8',
+        'dark-ok-bg': '#052E16',
+        'dark-ok-text': '#86EFAC',
+        'dark-info-bg': '#172554',
+        'dark-info-text': '#93C5FD',
+        'dark-warn-bg': '#451A03',
+        'dark-warn-text': '#FCD34D',
+        'dark-err-bg': '#450A0A',
+        'dark-err-text': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-charcoal-text font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 bg-warm-cream border-b border-sand-border px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+    <a href="#" class="min-h-[48px] inline-flex items-center gap-gutter-xs text-deep-teal font-label text-label-lg">
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+      <span data-design-text-token="label-lg">Dettaglio</span>
+    </a>
+    <span class="font-title text-title-md text-deep-teal tabular-nums" data-design-text-token="title-md">Chiusura #1042</span>
+    <span class="w-16"></span>
+  </header>
+
+  <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md pb-gutter-xl">
+
+    <!-- FOTO PRIMA / DOPO -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-sm">
+      <h1 class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Foto prima / dopo</h1>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <div class="relative rounded-DEFAULT overflow-hidden border border-sand-border">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg9byPakFhqioea6reJwYimLbmq8B1Q6Vxs_DyZrLVPdaQqg4dp9aLsrdv_AEptkehVUK6novkRLkdd7R6WGc6J-whk6obeb9wK2lXDHa_LehLKLRm3PaSC8mgpN6yh5Qj54pEuBTfvQthaHkqiBs9kSgf2sy3XXLtNssR26vI1Zz7o0IbjlHH4AIKh4iYmyyQmzIpQ0u2HSgL05KQRTyk4zRhxdsgdr1HQHp7a7p3fen5KzCj8R5_dg" alt="Foto prima" class="w-full h-28 object-cover">
+          <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-warm-white text-deep-teal font-label text-label-sm" data-design-text-token="label-sm">Prima</span>
+        </div>
+        <label class="min-h-[112px] rounded-DEFAULT border-2 border-dashed border-sand-border bg-warm-cream flex flex-col items-center justify-center gap-1 cursor-pointer">
+          <span class="material-symbols-outlined text-deep-teal text-headline-md" aria-hidden="true">add_a_photo</span>
+          <span class="font-label text-label-sm text-deep-teal" data-design-text-token="label-sm">Aggiungi Dopo</span>
+          <input type="file" accept="image/*" class="sr-only">
+        </label>
+      </div>
+    </section>
+
+    <!-- MATERIALE UTILIZZATO + STEPPERS -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-col gap-0.5">
+        <h2 class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Materiale utilizzato</h2>
+        <p class="font-body text-body-sm text-status-ok-text" data-design-text-token="body-sm">
+          Il magazzino verrà aggiornato automaticamente
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm p-2.5 rounded-DEFAULT bg-warm-cream">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">Unità interna 9.000 BTU</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" aria-label="Diminuisci" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">−</button>
+            <span class="w-8 text-center font-title text-title-md text-deep-teal tabular-nums" data-design-text-token="title-md">1</span>
+            <button type="button" aria-label="Aumenta" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">+</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm p-2.5 rounded-DEFAULT bg-warm-cream">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">Tubo rame isolato (m)</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" aria-label="Diminuisci" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">−</button>
+            <span class="w-8 text-center font-title text-title-md text-deep-teal tabular-nums" data-design-text-token="title-md">5</span>
+            <button type="button" aria-label="Aumenta" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">+</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm p-2.5 rounded-DEFAULT bg-warm-cream">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">Staffa antivibrante</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" aria-label="Diminuisci" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">−</button>
+            <span class="w-8 text-center font-title text-title-md text-deep-teal tabular-nums" data-design-text-token="title-md">1</span>
+            <button type="button" aria-label="Aumenta" class="w-12 h-12 rounded-DEFAULT bg-sand text-on-sand font-title text-title-lg flex items-center justify-center">+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELAZIONE TECNICA -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-xs">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Note di fine lavoro</span>
+        <textarea rows="3" class="w-full rounded-DEFAULT bg-warm-cream border border-sand-border p-3 font-body text-body-md text-charcoal-text">Installazione completata, prova tenuta azoto e vuoto effettuati. Impianto collaudato con il cliente.</textarea>
+      </label>
+    </section>
+
+    <!-- FIRMA DEL CLIENTE -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-xs">
+      <div class="flex items-center justify-between">
+        <span class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Firma del cliente</span>
+        <button type="button" class="font-label text-label-sm text-terracotta-dark" data-design-text-token="label-sm">Cancella</button>
+      </div>
+      <div class="h-28 rounded-DEFAULT bg-warm-cream border border-sand-border flex items-center justify-center p-gutter-sm">
+        <svg class="w-full h-20 text-deep-teal" viewBox="0 0 260 64" fill="none" aria-label="Firma del cliente">
+          <path d="M24 44 C38 14, 54 14, 58 42 C62 52, 74 26, 86 32 C98 38, 108 22, 122 36 C138 48, 165 20, 195 34 C210 40, 226 36, 240 32" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- GOOGLE REVIEW CHECKBOX -->
+    <label class="min-h-[48px] rounded-xl bg-sand p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+      <input type="checkbox" checked class="w-5 h-5 rounded border-sand-border text-deep-teal">
+      <span class="font-label text-label-md text-on-sand" data-design-text-token="label-md">Invia richiesta recensione Google al cliente</span>
+    </label>
+
+    <!-- CHIUDI INTERVENTO -->
+    <button type="button" class="w-full min-h-14 inline-flex items-center justify-center gap-gutter-sm rounded-full bg-terracotta-orange text-on-terracotta font-label text-label-lg shadow-sm">
+      <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+      <span data-design-text-token="label-lg">Chiudi intervento</span>
+    </button>
+
+  </main>
+
+
+
+</body></html>

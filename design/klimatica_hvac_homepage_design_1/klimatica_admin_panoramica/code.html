@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Panoramica</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- SHARED LEFT SIDEBAR -->
+    <aside class="w-[240px] shrink-0 bg-surface border-r border-outline-subtle flex flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-4 flex flex-col gap-6">
+        <!-- Brand -->
+        <div class="flex items-center justify-between px-2 pt-1">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-md bg-primary flex items-center justify-center text-on-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                <circle cx="12" cy="12" r="3" fill="#00B4D8"></circle>
+              </svg>
+            </span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Klimatica</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-ice-blue text-primary">Admin</span>
+        </div>
+
+        <!-- Menu -->
+        <nav aria-label="Menu gestionale" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-ice-blue text-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Panoramica</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Magazzino</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">build</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Interventi</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Planning</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Lead</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_offer</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Offerte</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Staff</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Impostazioni</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-outline-subtle">
+        <div class="bg-surface-subtle rounded-md p-3 flex flex-col gap-1 border border-outline-subtle">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Sedi operative</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Mantova · Verona</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN COLUMN -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- TOP BAR -->
+      <header class="h-16 bg-surface border-b border-outline-subtle px-6 flex items-center justify-between gap-4 shrink-0">
+        <!-- Global Search -->
+        <div class="relative w-96">
+          <span class="material-symbols-outlined text-[18px] text-on-surface-subtle absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input type="search" placeholder="Cerca prodotto, cliente, intervento..." aria-label="Ricerca globale" class="w-full pl-9 pr-4 py-2 rounded-md bg-surface-subtle border border-outline-subtle text-body-sm text-on-surface placeholder:text-on-surface-subtle focus:border-primary focus:ring-0">
+        </div>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-4 shrink-0">
+          <!-- Branch Selector -->
+          <div class="inline-flex items-center rounded-md bg-surface-subtle p-1 border border-outline-subtle" role="group" aria-label="Selettore sede">
+            <button type="button" class="px-3 py-1.5 rounded-sm bg-surface text-primary shadow-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Tutte le sedi</span>
+            </button>
+            <button type="button" class="px-3 py-1.5 rounded-sm text-on-surface-muted hover:text-on-surface">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Mantova</span>
+            </button>
+            <button type="button" class="px-3 py-1.5 rounded-sm text-on-surface-muted hover:text-on-surface">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Verona</span>
+            </button>
+          </div>
+
+          <!-- Notification Bell -->
+          <button type="button" aria-label="Notifiche (3)" class="relative w-10 h-10 rounded-md bg-surface-subtle border border-outline-subtle flex items-center justify-center text-on-surface-muted hover:text-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-danger text-on-danger flex items-center justify-center tabular-nums">3</span>
+          </button>
+
+          <!-- Admin Avatar -->
+          <div class="flex items-center gap-2.5 pl-2 border-l border-outline-subtle">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center">
+              <span data-design-text-token="label-md" class="font-label text-label-md">AL</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Andrea Lombardi</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Responsabile</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- CONTENT -->
+      <main class="p-6 flex flex-col gap-6">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Panoramica operativa</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Domenica 13 Dicembre 2026 · Situazione magazzino, lead e squadra tecnica</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-3 py-1.5 rounded-full bg-surface border border-outline-subtle text-on-surface-muted">Aggiornato ora</span>
+        </div>
+
+        <!-- KPI CARDS ROW (6 cards) -->
+        <section aria-label="Indicatori chiave" class="grid grid-cols-6 gap-4">
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Prodotti disponibili</span>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">128</span>
+              <span class="px-2 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">OK</span>
+            </div>
+          </div>
+
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Scorte basse</span>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-warning-tint tabular-nums">9</span>
+              <span class="px-2 py-0.5 rounded-full bg-warning-tint text-on-warning-tint font-label text-label-sm">Attenzione</span>
+            </div>
+          </div>
+
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Esauriti</span>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-danger-tint tabular-nums">4</span>
+              <span class="px-2 py-0.5 rounded-full bg-danger-tint text-on-danger-tint font-label text-label-sm">Urgente</span>
+            </div>
+          </div>
+
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Lead oggi</span>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">7</span>
+              <span class="px-2 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm tabular-nums">+2 vs ieri</span>
+            </div>
+          </div>
+
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Interventi oggi</span>
+            <div class="flex items-baseline justify-between gap-1">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">12</span>
+              <span class="font-label text-label-sm text-on-success-tint tabular-nums">5 completati</span>
+            </div>
+          </div>
+
+          <div class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-2 shadow-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Promo attive</span>
+            <div class="flex items-baseline justify-between">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">3</span>
+              <span class="px-2 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm">Natale</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ALERTS + LEADS CHART -->
+        <div class="grid grid-cols-12 gap-6">
+          <!-- Alerts Panel -->
+          <section class="col-span-5 bg-surface rounded-lg border border-outline-subtle p-5 flex flex-col gap-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Avvisi prioritari</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle tabular-nums">3 attivi</span>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="p-3.5 rounded-md bg-danger-tint/60 border border-danger/20 flex items-start justify-between gap-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-on-danger-tint mt-0.5" aria-hidden="true">error</span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-danger-tint">Daikin Perfera 12.000 BTU – Esaurito a Verona</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Nascosto automaticamente dalle promo di Verona.</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-full bg-danger text-on-danger shrink-0">Esaurito</span>
+              </div>
+
+              <div class="p-3.5 rounded-md bg-warning-tint/60 border border-warning/30 flex items-start justify-between gap-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-on-warning-tint mt-0.5" aria-hidden="true">warning</span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-on-warning-tint">Hisense Hi-Comfort 9.000 BTU – solo 2 pezzi a Mantova</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Sotto soglia minima (5 pz). Consigliato riordino.</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-full bg-warning text-on-warning shrink-0">Scorte basse</span>
+              </div>
+
+              <div class="p-3.5 rounded-md bg-ice-blue border border-primary/20 flex items-start justify-between gap-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-0.5" aria-hidden="true">schedule</span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-primary">Promo Natale scade tra 12 giorni</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Daikin Dual Split A++: 14 preventivi generati finora.</p>
+                  </div>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-full bg-surface text-primary border border-primary/20 shrink-0">Promo</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Leads 30 Days Chart -->
+          <section class="col-span-7 bg-surface rounded-lg border border-outline-subtle p-5 flex flex-col justify-between gap-4 shadow-sm">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Lead ultimi 30 giorni per canale</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">Totale periodo: 164 richieste preventivo</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-muted"><span class="w-2.5 h-2.5 rounded-sm bg-primary"></span>Sito (68)</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-muted"><span class="w-2.5 h-2.5 rounded-sm bg-success"></span>WhatsApp (42)</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-muted"><span class="w-2.5 h-2.5 rounded-sm bg-cyan-accent"></span>Telefono (31)</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-muted"><span class="w-2.5 h-2.5 rounded-sm bg-warning"></span>Google Ads (23)</span>
+              </div>
+            </div>
+
+            <!-- Clean SVG Stacked Bar Chart (15 grouped 2-day buckets over 30 days) -->
+            <div class="w-full pt-2">
+              <svg viewBox="0 0 640 175" class="w-full h-44" role="img" aria-label="Grafico lead ultimi 30 giorni">
+                <line x1="28" y1="20" x2="630" y2="20" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+                <line x1="28" y1="65" x2="630" y2="65" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+                <line x1="28" y1="110" x2="630" y2="110" stroke="#E2E8F0" stroke-dasharray="3 3"></line>
+                <line x1="28" y1="150" x2="630" y2="150" stroke="#CBD5E1"></line>
+
+                <text x="20" y="24" text-anchor="end" font-family="Inter, sans-serif" font-size="10" fill="#565E74">12</text>
+                <text x="20" y="69" text-anchor="end" font-family="Inter, sans-serif" font-size="10" fill="#565E74">8</text>
+                <text x="20" y="114" text-anchor="end" font-family="Inter, sans-serif" font-size="10" fill="#565E74">4</text>
+                <text x="20" y="153" text-anchor="end" font-family="Inter, sans-serif" font-size="10" fill="#565E74">0</text>
+
+                <!-- 15 bars -->
+                <g transform="translate(40,0)">
+                  <rect x="0" y="110" width="22" height="40" rx="2" fill="#0B3D91"></rect><rect x="0" y="88" width="22" height="20" rx="2" fill="#16A34A"></rect><rect x="0" y="72" width="22" height="14" rx="2" fill="#00B4D8"></rect>
+                  <rect x="38" y="102" width="22" height="48" rx="2" fill="#0B3D91"></rect><rect x="38" y="76" width="22" height="24" rx="2" fill="#16A34A"></rect><rect x="38" y="58" width="22" height="16" rx="2" fill="#F59E0B"></rect>
+                  <rect x="76" y="118" width="22" height="32" rx="2" fill="#0B3D91"></rect><rect x="76" y="96" width="22" height="20" rx="2" fill="#16A34A"></rect>
+                  <rect x="114" y="95" width="22" height="55" rx="2" fill="#0B3D91"></rect><rect x="114" y="65" width="22" height="28" rx="2" fill="#16A34A"></rect><rect x="114" y="48" width="22" height="15" rx="2" fill="#00B4D8"></rect>
+                  <rect x="152" y="106" width="22" height="44" rx="2" fill="#0B3D91"></rect><rect x="152" y="80" width="22" height="24" rx="2" fill="#00B4D8"></rect><rect x="152" y="64" width="22" height="14" rx="2" fill="#F59E0B"></rect>
+                  <rect x="190" y="114" width="22" height="36" rx="2" fill="#0B3D91"></rect><rect x="190" y="86" width="22" height="26" rx="2" fill="#16A34A"></rect>
+                  <rect x="228" y="92" width="22" height="58" rx="2" fill="#0B3D91"></rect><rect x="228" y="62" width="22" height="28" rx="2" fill="#16A34A"></rect><rect x="228" y="40" width="22" height="20" rx="2" fill="#00B4D8"></rect>
+                  <rect x="266" y="104" width="22" height="46" rx="2" fill="#0B3D91"></rect><rect x="266" y="78" width="22" height="24" rx="2" fill="#16A34A"></rect><rect x="266" y="58" width="22" height="18" rx="2" fill="#F59E0B"></rect>
+                  <rect x="304" y="112" width="22" height="38" rx="2" fill="#0B3D91"></rect><rect x="304" y="84" width="22" height="26" rx="2" fill="#00B4D8"></rect>
+                  <rect x="342" y="98" width="22" height="52" rx="2" fill="#0B3D91"></rect><rect x="342" y="68" width="22" height="28" rx="2" fill="#16A34A"></rect><rect x="342" y="50" width="22" height="16" rx="2" fill="#F59E0B"></rect>
+                  <rect x="380" y="90" width="22" height="60" rx="2" fill="#0B3D91"></rect><rect x="380" y="58" width="22" height="30" rx="2" fill="#16A34A"></rect><rect x="380" y="36" width="22" height="20" rx="2" fill="#00B4D8"></rect>
+                  <rect x="418" y="108" width="22" height="42" rx="2" fill="#0B3D91"></rect><rect x="418" y="82" width="22" height="24" rx="2" fill="#16A34A"></rect>
+                  <rect x="456" y="96" width="22" height="54" rx="2" fill="#0B3D91"></rect><rect x="456" y="66" width="22" height="28" rx="2" fill="#00B4D8"></rect><rect x="456" y="48" width="22" height="16" rx="2" fill="#F59E0B"></rect>
+                  <rect x="494" y="100" width="22" height="50" rx="2" fill="#0B3D91"></rect><rect x="494" y="70" width="22" height="28" rx="2" fill="#16A34A"></rect><rect x="494" y="54" width="22" height="14" rx="2" fill="#00B4D8"></rect>
+                  <rect x="532" y="88" width="22" height="62" rx="2" fill="#0B3D91"></rect><rect x="532" y="56" width="22" height="30" rx="2" fill="#16A34A"></rect><rect x="532" y="34" width="22" height="20" rx="2" fill="#F59E0B"></rect>
+                </g>
+
+                <text x="51" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#565E74">14 Nov</text>
+                <text x="203" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#565E74">24 Nov</text>
+                <text x="355" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#565E74">04 Dic</text>
+                <text x="583" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#565E74">Oggi</text>
+              </svg>
+            </div>
+          </section>
+        </div>
+
+        <!-- TODAY'S INTERVENTIONS TIMELINE BY TECHNICIAN -->
+        <section class="bg-surface rounded-lg border border-outline-subtle p-5 flex flex-col gap-4 shadow-sm">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Timeline interventi di oggi per tecnico</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">12 interventi programmati su Mantova e Verona</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface-muted font-label text-label-sm border border-outline-subtle">Da fare</span>
+              <span class="px-2.5 py-1 rounded-full bg-cyan-tint text-on-cyan-accent font-label text-label-sm">In viaggio</span>
+              <span class="px-2.5 py-1 rounded-full bg-ice-blue text-primary font-label text-label-sm">In corso</span>
+              <span class="px-2.5 py-1 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span>
+              <span class="px-2.5 py-1 rounded-full bg-danger-tint text-on-danger-tint font-label text-label-sm">Problema</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 gap-4">
+            <!-- Marco -->
+            <div class="bg-surface-subtle rounded-md border border-outline-subtle p-3.5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Marco R.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Mantova</span>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">08:30 · #1045</span>
+                  <span class="px-2 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Installazione Dual Split · Cerese</p>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">14:00 · #1048</span>
+                  <span class="px-2 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm">In corso</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Sostituzione Caldaia · Porto Mantovano</p>
+              </div>
+            </div>
+
+            <!-- Luca -->
+            <div class="bg-surface-subtle rounded-md border border-outline-subtle p-3.5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Luca B.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Verona</span>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">09:00 · #1042</span>
+                  <span class="px-2 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Mitsubishi MSZ-LN · Borgo Trento</p>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">15:30 · #1050</span>
+                  <span class="px-2 py-0.5 rounded-full bg-cyan-tint text-on-cyan-accent font-label text-label-sm">In viaggio</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Manutenzione annuale · Villafranca</p>
+              </div>
+            </div>
+
+            <!-- Ahmed -->
+            <div class="bg-surface-subtle rounded-md border border-outline-subtle p-3.5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Ahmed K.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Mantova</span>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">10:30 · #1046</span>
+                  <span class="px-2 py-0.5 rounded-full bg-danger-tint text-on-danger-tint font-label text-label-sm">Problema</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Riparazione pompa · Suzzara</p>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">16:30 · #1051</span>
+                  <span class="px-2 py-0.5 rounded-full bg-surface-subtle text-on-surface-muted border border-outline-subtle font-label text-label-sm">Da fare</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Sopralluogo tecnico · Castiglione</p>
+              </div>
+            </div>
+
+            <!-- Giulia -->
+            <div class="bg-surface-subtle rounded-md border border-outline-subtle p-3.5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Giulia V.</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle">Verona</span>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">09:30 · #1044</span>
+                  <span class="px-2 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Sanificazione 3 split · San Zeno</p>
+              </div>
+              <div class="bg-surface rounded-sm p-2.5 border border-outline-subtle flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">14:30 · #1049</span>
+                  <span class="px-2 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm">In corso</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Collaudo caldaia Sime · Legnago</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

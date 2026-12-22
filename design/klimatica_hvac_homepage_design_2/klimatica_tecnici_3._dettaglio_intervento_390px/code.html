@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Dettaglio Intervento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FAF6F0',
+        'on-warm-cream': '#2B2B2B',
+        'sand': '#EADBC8',
+        'on-sand': '#2B2B2B',
+        'sand-soft': '#FEEEDB',
+        'sand-border': '#D3C4B2',
+        'surface-warm-white': '#FEFCF9',
+        'surface-cream-soft': '#F4F0EA',
+        'deep-teal': '#1F4E5F',
+        'on-deep-teal': '#FFFFFF',
+        'teal-dark': '#003545',
+        'on-teal-dark': '#FFFFFF',
+        'teal-soft': '#DFF4FF',
+        'on-teal-soft': '#001F29',
+        'teal-mid': '#376476',
+        'terracotta-orange': '#E2683C',
+        'on-terracotta': '#390C00',
+        'terracotta-soft': '#FFEDE8',
+        'on-terracotta-soft': '#5C1900',
+        'terracotta-dark': '#832700',
+        'charcoal-text': '#2B2B2B',
+        'text-muted': '#5F5E5E',
+        'whatsapp-green': '#1E7E45',
+        'on-whatsapp': '#FFFFFF',
+        'star-amber': '#B45309',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'status-ok-text': '#15803D',
+        'status-warn': '#F59E0B',
+        'status-warn-bg': '#FEF3C7',
+        'status-warn-text': '#92400E',
+        'status-err': '#DC2626',
+        'status-err-bg': '#FEE2E2',
+        'status-err-text': '#B91C1C',
+        'status-info': '#2563EB',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1D4ED8',
+        'admin-bg': '#F8FAFC',
+        'admin-surface': '#FFFFFF',
+        'admin-border': '#E2E8F0',
+        'admin-muted': '#64748B',
+        'dark-bg': '#0F172A',
+        'dark-surface': '#1E293B',
+        'dark-border': '#334155',
+        'dark-text': '#F8FAFC',
+        'dark-muted': '#94A3B8',
+        'dark-ok-bg': '#052E16',
+        'dark-ok-text': '#86EFAC',
+        'dark-info-bg': '#172554',
+        'dark-info-text': '#93C5FD',
+        'dark-warn-bg': '#451A03',
+        'dark-warn-text': '#FCD34D',
+        'dark-err-bg': '#450A0A',
+        'dark-err-text': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-charcoal-text font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- TOP HEADER WITH BACK -->
+  <header class="sticky top-0 z-40 bg-warm-cream border-b border-sand-border px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+    <a href="#" class="min-h-[48px] inline-flex items-center gap-gutter-xs text-deep-teal font-label text-label-lg">
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+      <span data-design-text-token="label-lg">Oggi</span>
+    </a>
+    <span class="font-title text-title-md text-deep-teal tabular-nums" data-design-text-token="title-md">Intervento #1042</span>
+    <span class="px-2.5 py-1 rounded-full bg-status-info-bg text-status-info-text font-label text-label-sm" data-design-text-token="label-sm">Installazione</span>
+  </header>
+
+  <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md pb-gutter-xl">
+
+    <!-- BIG STATUS STEPPER -->
+    <section aria-label="Stato intervento" class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-sm">
+      <span class="font-label text-label-sm text-text-muted" data-design-text-token="label-sm">Avanzamento</span>
+      <div class="grid grid-cols-4 gap-1 text-center">
+        <div class="flex flex-col items-center gap-1">
+          <span class="w-8 h-8 rounded-full bg-status-ok-bg text-status-ok-text flex items-center justify-center font-label text-label-sm">1</span>
+          <span class="font-label text-label-sm text-status-ok-text" data-design-text-token="label-sm">Da fare</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="w-8 h-8 rounded-full bg-status-ok-bg text-status-ok-text flex items-center justify-center font-label text-label-sm">2</span>
+          <span class="font-label text-label-sm text-status-ok-text" data-design-text-token="label-sm">In viaggio</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="w-8 h-8 rounded-full bg-deep-teal text-on-deep-teal flex items-center justify-center font-label text-label-sm">3</span>
+          <span class="font-label text-label-sm text-deep-teal" data-design-text-token="label-sm">In corso</span>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+          <span class="w-8 h-8 rounded-full bg-sand text-text-muted flex items-center justify-center font-label text-label-sm">4</span>
+          <span class="font-label text-label-sm text-text-muted" data-design-text-token="label-sm">Completata</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT INFO + CALL / WHATSAPP + MINI MAP -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-md text-deep-teal" data-design-text-token="headline-md">Famiglia Rossi</h1>
+        <p class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">Via Roma 12, 46100 Mantova (MN) · Piano 2 (con ascensore)</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="tel:3481122334" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-deep-teal text-on-deep-teal font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Chiama</span>
+        </a>
+        <a href="#whatsapp" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-whatsapp-green text-on-whatsapp font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-md">WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Mini Map -->
+      <div class="rounded-DEFAULT overflow-hidden border border-sand-border bg-sand-soft flex items-center justify-between p-gutter-sm gap-gutter-sm">
+        <svg class="w-28 h-16 shrink-0 rounded-sm" viewBox="0 0 140 80" fill="none" aria-hidden="true">
+          <rect width="140" height="80" rx="8" fill="#EADBC8"></rect>
+          <path d="M12 62 L52 38 L95 48 L128 18" stroke="#1F4E5F" stroke-width="3" stroke-linecap="round"></path>
+          <path d="M34 12 L68 70" stroke="#D3C4B2" stroke-width="2"></path>
+          <circle cx="72" cy="42" r="7" fill="#E2683C"></circle>
+          <circle cx="72" cy="42" r="3" fill="#FFFFFF"></circle>
+        </svg>
+        <div class="flex flex-col gap-0.5 flex-1">
+          <span class="font-label text-label-md text-deep-teal" data-design-text-token="label-md">12 min da te</span>
+          <span class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Apri percorso su Google Maps</span>
+        </div>
+        <span class="material-symbols-outlined text-deep-teal" aria-hidden="true">directions</span>
+      </div>
+    </section>
+
+    <!-- NOTES FROM OFFICE -->
+    <section class="rounded-xl bg-sand p-gutter-md flex flex-col gap-gutter-xs">
+      <div class="flex items-center gap-gutter-xs text-deep-teal">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">sticky_note_2</span>
+        <h2 class="font-title text-title-md" data-design-text-token="title-md">Note dall&#39;ufficio</h2>
+      </div>
+      <p class="font-body text-body-md text-on-sand" data-design-text-token="body-md">
+        Il cliente preferisce montare l&#39;unità esterna sul balcone interno lato cucina. Portare scala da 3 metri.
+      </p>
+    </section>
+
+    <!-- FOTO DEL CLIENTE (3 thumbnails) -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Foto del cliente (3)</h2>
+      <div class="grid grid-cols-3 gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg9byPakFhqioea6reJwYimLbmq8B1Q6Vxs_DyZrLVPdaQqg4dp9aLsrdv_AEptkehVUK6novkRLkdd7R6WGc6J-whk6obeb9wK2lXDHa_LehLKLRm3PaSC8mgpN6yh5Qj54pEuBTfvQthaHkqiBs9kSgf2sy3XXLtNssR26vI1Zz7o0IbjlHH4AIKh4iYmyyQmzIpQ0u2HSgL05KQRTyk4zRhxdsgdr1HQHp7a7p3fen5KzCj8R5_dg" alt="Parete soggiorno" class="w-full h-24 rounded-DEFAULT object-cover border border-sand-border">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0j4M6W-k_CL6rhSn5v9_fjb60PfzReTLZ2fHyVJl76Q4ERgRGShM1cpt4ewF89ByMPTDAGvPupWlNxlLYCUIcEUuFRjQnNhRMSZJ9yPqaw9f9wBrubakWlczjUuMR962K7FghxFgCtK2a-1hXzANGHh31cyN7dLgplMLany8tvhIAVPZeM71EIOCTyyjwm7LpptvJq4msqhTOEWVw7HqZUoTAK_bB4dj27MBqn7-3Lxu8dAXs6dH6nw" alt="Balcone esterno" class="w-full h-24 rounded-DEFAULT object-cover border border-sand-border">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRd4eqefoEZ1qwVp9lDrl-IPvQu3g2yO9S0eWDVY3END2VTc7OFPD8cYAps-dvitSx701MX0pRLQpBxG7GhzEGzdLzeHPlhHtSiKrb4YH3aITuI3mQjTVt-B5HYeI0SZJUyb0ayDEy-ha2EHnafck5JcZvctfKSckq9caT27PrA99Y49OjD6Q8A1Bpoi1opDccJqUu1riPdMtW1jAsYT6a7JJu5nEFHbJJNR30GlFU2xgE6uKjRw" alt="Sala da pranzo" class="w-full h-24 rounded-DEFAULT object-cover border border-sand-border">
+      </div>
+    </section>
+
+    <!-- MATERIALE DA PORTARE CHECKLIST -->
+    <section class="rounded-xl bg-surface-warm-white border border-sand-border p-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-title text-title-md text-deep-teal" data-design-text-token="title-md">Materiale da portare</h2>
+      <div class="flex flex-col gap-gutter-xs">
+        <label class="min-h-[48px] flex items-center gap-gutter-sm px-2 rounded-sm bg-warm-cream cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded border-sand-border text-deep-teal">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">1x unità interna 9.000 BTU</span>
+        </label>
+        <label class="min-h-[48px] flex items-center gap-gutter-sm px-2 rounded-sm bg-warm-cream cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded border-sand-border text-deep-teal">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">1x unità esterna Daikin</span>
+        </label>
+        <label class="min-h-[48px] flex items-center gap-gutter-sm px-2 rounded-sm bg-warm-cream cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded border-sand-border text-deep-teal">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">5m tubo rame isolato</span>
+        </label>
+        <label class="min-h-[48px] flex items-center gap-gutter-sm px-2 rounded-sm bg-warm-cream cursor-pointer">
+          <input type="checkbox" class="w-5 h-5 rounded border-sand-border text-deep-teal">
+          <span class="font-body text-body-md text-charcoal-text" data-design-text-token="body-md">Staffa antivibrante da parete</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- PRIMARY & SECONDARY ACTIONS -->
+    <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+      <button type="button" class="w-full min-h-14 inline-flex items-center justify-center gap-gutter-sm rounded-full bg-terracotta-orange text-on-terracotta font-label text-label-lg shadow-sm">
+        <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+        <span data-design-text-token="label-lg">Inizia intervento</span>
+      </button>
+      <button type="button" class="w-full min-h-[48px] inline-flex items-center justify-center gap-gutter-sm rounded-full bg-status-err-bg text-status-err-text border border-status-err font-label text-label-lg">
+        <span class="material-symbols-outlined" aria-hidden="true">report_problem</span>
+        <span data-design-text-token="label-lg">Segnala problema</span>
+      </button>
+    </div>
+
+  </main>
+
+
+
+</body></html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Dettaglio Intervento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[884px] pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- TOP BAR WITH BACK -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-subtle px-4 h-16 flex items-center justify-between gap-2">
+    <a href="#" aria-label="Torna a Oggi" class="w-12 h-12 rounded-md flex items-center justify-center text-on-surface hover:bg-surface-subtle">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">arrow_back</span>
+    </a>
+    <div class="text-center">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase">Intervento #1042</span>
+      <h1 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Installazione · 08:30</h1>
+    </div>
+    <span data-design-text-token="label-sm" class="font-label text-label-sm px-2.5 py-1 rounded-full bg-ice-blue text-primary">Installazione</span>
+  </header>
+
+  <main class="px-4 py-5 flex flex-col gap-5">
+    <!-- BIG STATUS STEPPER -->
+    <section class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-3">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Stato avanzamento</span>
+      <div class="grid grid-cols-4 gap-1.5">
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="w-full h-2 rounded-full bg-primary"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary text-center">Da fare</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="w-full h-2 rounded-full bg-primary"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary text-center">In viaggio</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="w-full h-2 rounded-full bg-outline-subtle"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle text-center">In corso</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5">
+          <div class="w-full h-2 rounded-full bg-outline-subtle"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-subtle text-center">Completata</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT INFO + CALL & WHATSAPP + MINI MAP -->
+    <section class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-4">
+      <div>
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Famiglia Rossi</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted mt-0.5">Via Roma 12, 46100 Mantova (MN)</p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <a href="tel:3481234567" class="min-h-[48px] rounded-md bg-ice-blue text-primary flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Chiama</span>
+        </a>
+        <a href="https://wa.me/393481234567" class="min-h-[48px] rounded-md bg-success-tint text-on-success-tint flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Mini Map -->
+      <div class="rounded-md bg-ice-blue border border-outline-subtle p-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">location_on</span>
+          <div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">12 min dalla sede Mantova</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Citofono Rossi · Scala B, 2° piano</p>
+          </div>
+        </div>
+        <a href="#naviga" class="min-h-[48px] px-3.5 rounded-md bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Mappa</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- NOTES FROM OFFICE -->
+    <section class="bg-warning-tint/50 rounded-lg border border-warning/30 p-4 flex flex-col gap-1.5">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-on-warning-tint" aria-hidden="true">sticky_note_2</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-warning-tint">Note dall&#39;ufficio</span>
+      </div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">
+        Parete esterna in cappotto da 10 cm: usare tasselli lunghi. Presa dedicata già presente sul balcone.
+      </p>
+    </section>
+
+    <!-- FOTO DEL CLIENTE (3 thumbnails) -->
+    <section class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-3">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Foto del cliente (3)</span>
+      <div class="grid grid-cols-3 gap-2.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnitiA9NjjNDOFj0haa2zEWVybPl0gubL1mDYjxpx99xV8gwp-zV2-hOAkUv7w5E2UjE3NUrG-I_RgtRH1xNJlSnJhTz0jT8l0w_RvWDP235nCeNzwatH77zk2p6RsTPAehHLGElHHBMB8Vcp9InkIv5HHpOnhgMXME5DWuThwOyRhkGpKceB5fTLPEdvvusG_b5-N3brmIjfV3ntPffbDt2VsSadvOmZwQ6az17dBDlrJfPElPMVNuQ" alt="Parete interna soggiorno" class="w-full h-24 object-cover rounded-sm border border-outline-subtle">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9e4n_QeZZKluD2s81j6nMqnMfVhMIyhbQqzbSWgXHaRH1-kNwSucy0JW0m1eNRfL-bHn_KvA7uLPaDPrWi9MFxQ7mg4E0sihm3rgu6b_CLTm0GCKAvLMQ2RtJGVckHo7SmRPy5LIrje1YGUnWtPUDjcOfKAI2hJDvXMKK634vDztiJYejX_3cDrg_3nKu5-82WnIwouCs7LTb2K50DRTAk6tEAwhrZyDK8UGm0xae-46eRQAT6_NfjQ" alt="Balcone esterno" class="w-full h-24 object-cover rounded-sm border border-outline-subtle">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJrsTkQ1vmvwJ5ek7IRA9HqQ5FJ17nP8psiJcd0Z2J6yP1IUcAMFQAMlb-7dn7OJz-Lz07cNWx4ILBJLGmvGitPGIxOyVqjKs1mTE-BZzi7jOqvASGmkaoqbgRX0TJgWEsxqMhf99JI6PyU6DQyr2zpCyc9wbTTApy5Bd_w7PzI5O169sf1nqVEZIvGVNsWZbn4N4-_h9AcVb7LVudfi405153-vFL6O7zpYPcDIIniz8t4ihs5oCdbQ" alt="Dettaglio tubazioni" class="w-full h-24 object-cover rounded-sm border border-outline-subtle">
+      </div>
+    </section>
+
+    <!-- MATERIALE DA PORTARE CHECKLIST -->
+    <section class="bg-surface rounded-lg border border-outline-subtle p-4 flex flex-col gap-3">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Materiale da portare</span>
+      <div class="flex flex-col gap-1">
+        <label class="flex items-center gap-3 min-h-[48px] px-2 rounded-md hover:bg-surface-subtle cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1x Unità interna 9.000 BTU</span>
+        </label>
+        <label class="flex items-center gap-3 min-h-[48px] px-2 rounded-md hover:bg-surface-subtle cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1x Unità esterna</span>
+        </label>
+        <label class="flex items-center gap-3 min-h-[48px] px-2 rounded-md hover:bg-surface-subtle cursor-pointer">
+          <input type="checkbox" checked class="w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">5m tubo rame isolato</span>
+        </label>
+        <label class="flex items-center gap-3 min-h-[48px] px-2 rounded-md hover:bg-surface-subtle cursor-pointer">
+          <input type="checkbox" class="w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Staffa a muro con antivibranti</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ACTION BUTTONS -->
+    <div class="flex flex-col gap-3 pt-1">
+      <button type="button" class="w-full min-h-[56px] rounded-md bg-primary text-on-primary hover:bg-primary-hover shadow-sm flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">play_arrow</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Inizia intervento</span>
+      </button>
+      <button type="button" class="w-full min-h-[48px] rounded-md bg-surface border border-danger/40 text-on-danger-tint flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">report_problem</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Segnala problema</span>
+      </button>
+    </div>
+  </main>
+
+
+</body></html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Chiusura Intervento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'on-navy': '#FFFFFF',
+        'navy-elevated': '#101C2E',
+        'navy-surface': '#16243A',
+        'navy-border': '#253144',
+        'cool-blue': '#2E8BFF',
+        'cool-blue-tint': '#ECF0FF',
+        'cool-blue-deep': '#005DB7',
+        'on-cool-blue-deep': '#FFFFFF',
+        'warm-orange': '#FF7A1A',
+        'warm-orange-tint': '#FFEDE5',
+        'warm-orange-deep': '#9C4500',
+        'on-warm-orange-deep': '#FFFFFF',
+        'pronto-red': '#E11D48',
+        'on-pronto-red': '#FFFFFF',
+        'white': '#FFFFFF',
+        'light-gray': '#F3F5F8',
+        'surface': '#FFFFFF',
+        'on-surface': '#0A1628',
+        'surface-container': '#F3F5F8',
+        'on-surface-container': '#0A1628',
+        'surface-container-high': '#E6EBF2',
+        'on-surface-variant': '#3C475B',
+        'outline': '#6C778E',
+        'outline-variant': '#DDE2F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning-container': '#FFEDE5',
+        'on-warning-container': '#773300',
+        'neutral-container': '#ECF0FF',
+        'on-neutral-container': '#3C475B',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'on-status-ok-bg': '#14532D',
+        'status-low': '#F59E0B',
+        'status-low-bg': '#FEF3C7',
+        'on-status-low-bg': '#78350F',
+        'status-out': '#DC2626',
+        'on-status-out': '#FFFFFF',
+        'status-out-bg': '#FEE2E2',
+        'on-status-out-bg': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container text-on-surface font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant px-gutter-md h-16 flex items-center justify-between">
+    <a href="#job-detail" class="inline-flex items-center gap-1 min-h-[48px] font-headline text-title-md text-on-surface">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      <span>Chiusura #1045</span>
+    </a>
+    <span class="px-gutter-sm py-1 rounded-full bg-cool-blue-tint text-cool-blue-deep font-headline text-label-sm">In corso</span>
+  </header>
+
+  <main class="p-gutter-md flex flex-col gap-gutter-md flex-1">
+    <!-- FOTO PRIMA / DOPO UPLOAD GRID -->
+    <section class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm">
+      <h1 class="font-headline text-title-md text-on-surface">Foto prima / dopo</h1>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <div class="flex flex-col gap-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUwbxosRXN-7xaWI71L_KjZd6XwSTYFu9fPe8rlzspU16up6eazGPde3SDX2UWG512KOAF9hPESzn5iSshI-ndh7S0q7DHqVhlBs8I4azdSTlpHdHzPswrfzdaWdLkohBr4g6ttKya_V5mXU1ar-QSPAVtF9dphoAVbj3WsyYoa-Br_m7FxMgBHwIjSridFLZKJrZXvvZ0kS9Km91SbBNFtijVwNiNCTsJpfU8v8xxnydwW29zt8w0GQ" alt="Foto prima dell&#39;intervento" class="w-full h-28 object-cover rounded-lg border border-outline-variant">
+          <span class="text-label-sm font-headline text-on-surface-variant text-center">Prima (caricata)</span>
+        </div>
+        <button type="button" class="h-28 rounded-lg border-2 border-dashed border-cool-blue-deep bg-cool-blue-tint/40 flex flex-col items-center justify-center gap-1 text-cool-blue-deep min-h-[48px]">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add_a_photo</span>
+          <span class="font-headline text-label-sm">Scatta foto Dopo</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- MATERIALE UTILIZZATO CON STEPPER +/- -->
+    <section class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm">
+      <div>
+        <h2 class="font-headline text-title-md text-on-surface">Materiale utilizzato</h2>
+        <p class="text-label-sm text-cool-blue-deep font-headline mt-0.5">Il magazzino verrà aggiornato automaticamente</p>
+      </div>
+
+      <div class="flex flex-col divide-y divide-outline-variant">
+        <div class="py-2.5 flex items-center justify-between gap-2">
+          <span class="text-body-md text-on-surface font-headline">Valvola sicurezza 3 bar</span>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="stepQty(&#39;q1&#39;, -1)" aria-label="Riduci quantità" class="w-12 h-12 rounded-full border border-outline-variant bg-surface-container font-headline text-title-lg">−</button>
+            <span id="q1" class="w-6 text-center font-mono text-title-md tabular-nums">1</span>
+            <button type="button" onclick="stepQty(&#39;q1&#39;, 1)" aria-label="Aumenta quantità" class="w-12 h-12 rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-title-lg">+</button>
+          </div>
+        </div>
+
+        <div class="py-2.5 flex items-center justify-between gap-2">
+          <span class="text-body-md text-on-surface font-headline">Tubo rame coibentato (m)</span>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="stepQty(&#39;q2&#39;, -1)" aria-label="Riduci quantità" class="w-12 h-12 rounded-full border border-outline-variant bg-surface-container font-headline text-title-lg">−</button>
+            <span id="q2" class="w-6 text-center font-mono text-title-md tabular-nums">2</span>
+            <button type="button" onclick="stepQty(&#39;q2&#39;, 1)" aria-label="Aumenta quantità" class="w-12 h-12 rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-title-lg">+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORT BREVE -->
+    <section class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-xs">
+      <label for="tech-report" class="font-headline text-title-md text-on-surface">Rapporto intervento</label>
+      <textarea id="tech-report" rows="3" placeholder="Descrivi il lavoro eseguito e i test effettuati…" class="w-full rounded-md border border-outline-variant bg-surface-container text-body-md text-on-surface">Sostituita valvola di sicurezza, ripristinata pressione impianto a 1,5 bar e verificata tenuta fumi.</textarea>
+    </section>
+
+    <!-- FIRMA DEL CLIENTE -->
+    <section class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-xs">
+      <div class="flex items-center justify-between">
+        <span class="font-headline text-title-md text-on-surface">Firma del cliente</span>
+        <button type="button" class="text-label-sm font-headline text-cool-blue-deep min-h-[48px] px-2">Pulisci</button>
+      </div>
+      <div class="h-28 rounded-lg border border-outline-variant bg-surface-container flex items-center justify-center relative">
+        <svg viewBox="0 0 280 80" class="w-full h-full" role="img" aria-label="Firma cliente acquisita">
+          <path d="M35,55 Q65,20 85,50 T140,42 Q165,30 185,52 T245,38" fill="none" stroke="#0A1628" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- CHECKBOX RECENSIONE GOOGLE -->
+    <label class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center gap-gutter-sm min-h-[56px] cursor-pointer">
+      <input type="checkbox" checked class="w-6 h-6 rounded border-outline text-cool-blue-deep">
+      <span class="text-body-md text-on-surface font-headline">Invia richiesta recensione Google al cliente</span>
+    </label>
+
+    <!-- BIG CLOSE BUTTON -->
+    <div class="pb-gutter-lg pt-gutter-xs">
+      <button type="button" class="w-full min-h-14 rounded-full bg-success text-on-success font-headline text-title-md shadow-md">
+        Chiudi intervento
+      </button>
+    </div>
+  </main>
+
+  <script>
+    function stepQty(id, delta) {
+      const el = document.getElementById(id);
+      const next = Math.max(0, Number(el.textContent) + delta);
+      el.textContent = next;
+    }
+  </script>
+
+
+</body></html>

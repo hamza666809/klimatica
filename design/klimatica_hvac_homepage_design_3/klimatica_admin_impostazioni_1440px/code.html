@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Impostazioni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'on-navy': '#FFFFFF',
+        'navy-elevated': '#101C2E',
+        'navy-surface': '#16243A',
+        'navy-border': '#253144',
+        'cool-blue': '#2E8BFF',
+        'cool-blue-tint': '#ECF0FF',
+        'cool-blue-deep': '#005DB7',
+        'on-cool-blue-deep': '#FFFFFF',
+        'warm-orange': '#FF7A1A',
+        'warm-orange-tint': '#FFEDE5',
+        'warm-orange-deep': '#9C4500',
+        'on-warm-orange-deep': '#FFFFFF',
+        'pronto-red': '#E11D48',
+        'on-pronto-red': '#FFFFFF',
+        'white': '#FFFFFF',
+        'light-gray': '#F3F5F8',
+        'surface': '#FFFFFF',
+        'on-surface': '#0A1628',
+        'surface-container': '#F3F5F8',
+        'on-surface-container': '#0A1628',
+        'surface-container-high': '#E6EBF2',
+        'on-surface-variant': '#3C475B',
+        'outline': '#6C778E',
+        'outline-variant': '#DDE2F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning-container': '#FFEDE5',
+        'on-warning-container': '#773300',
+        'neutral-container': '#ECF0FF',
+        'on-neutral-container': '#3C475B',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'on-status-ok-bg': '#14532D',
+        'status-low': '#F59E0B',
+        'status-low-bg': '#FEF3C7',
+        'on-status-low-bg': '#78350F',
+        'status-out': '#DC2626',
+        'on-status-out': '#FFFFFF',
+        'status-out-bg': '#FEE2E2',
+        'on-status-out-bg': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-container text-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="w-64 shrink-0 bg-navy text-on-navy border-r border-navy-border min-h-[1024px] flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+      <a href="#panoramica" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded-md bg-gradient-to-br from-cool-blue to-warm-orange flex items-center justify-center text-on-navy shrink-0"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">thermostat</span></span>
+        <div><span class="font-headline text-title-md text-on-navy block leading-tight">Klimatica</span><span class="text-label-sm text-on-navy/65">Admin · MN / VR</span></div>
+      </a>
+      <nav aria-label="Menu gestionale" class="flex flex-col gap-gutter-xs">
+        <a href="#panoramica" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span><span>Panoramica</span></a>
+        <a href="#magazzino" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span><span>Magazzino</span></a>
+        <a href="#interventi" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">build</span><span>Interventi</span></a>
+        <a href="#planning" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span><span>Planning</span></a>
+        <a href="#lead" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">group_add</span><span>Lead</span></a>
+        <a href="#offerte" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">local_offer</span><span>Offerte</span></a>
+        <a href="#staff" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-on-navy/80 hover:bg-navy-surface text-body-md"><span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span><span>Staff</span></a>
+        <a href="#impostazioni" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-lg"><span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span><span>Impostazioni</span></a>
+      </nav>
+    </div>
+    <div class="p-gutter-lg border-t border-navy-border">
+      <div class="bg-navy-surface border border-navy-border rounded-md p-gutter-sm flex items-center gap-gutter-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-status-ok shrink-0"></span>
+        <div><p class="text-label-sm text-on-navy">Sincronizzazione sito</p><p class="text-label-sm text-on-navy/65">Aggiornato 1 min fa</p></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN SHELL -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 bg-surface border-b border-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-lg shrink-0">
+      <div class="relative flex-1 max-w-md"><span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span><input type="search" placeholder="Cerca prodotti, interventi, clienti, codici…" aria-label="Ricerca globale" class="w-full pl-10 pr-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container text-body-sm"></div>
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center gap-gutter-xs bg-surface-container border border-outline-variant rounded-full px-gutter-sm py-1"><span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">location_on</span><select aria-label="Seleziona sede" class="border-0 bg-transparent text-label-sm font-headline pr-6 py-0.5 focus:ring-0"><option selected>Tutte le sedi</option><option>Mantova</option><option>Verona</option></select></div>
+        <button type="button" aria-label="3 notifiche non lette" class="relative w-10 h-10 rounded-full border border-outline-variant bg-surface flex items-center justify-center"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span><span class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-status-out text-on-status-out text-label-sm font-headline flex items-center justify-center tabular-nums">3</span></button>
+        <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-outline-variant"><div class="w-9 h-9 rounded-full bg-navy text-on-navy font-headline text-label-sm flex items-center justify-center">ML</div><div class="leading-tight"><p class="font-headline text-label-sm">Marco Landi</p><p class="text-label-sm text-on-surface-variant">Amministratore</p></div></div>
+      </div>
+    </header>
+
+    <main class="p-gutter-lg flex gap-gutter-xl items-start">
+      <!-- LEFT SUB-NAVIGATION -->
+      <nav aria-label="Sezioni impostazioni" class="w-56 shrink-0 bg-surface border border-outline-variant rounded-lg p-gutter-sm flex flex-col gap-1">
+        <a href="#azienda" class="px-gutter-md py-2 rounded-md bg-cool-blue-tint text-cool-blue-deep font-headline text-label-lg">Azienda</a>
+        <a href="#sedi" class="px-gutter-md py-2 rounded-md text-on-surface-variant hover:bg-surface-container text-body-sm">Sedi</a>
+        <a href="#notifiche" class="px-gutter-md py-2 rounded-md text-on-surface-variant hover:bg-surface-container text-body-sm">Notifiche</a>
+        <a href="#integrazioni" class="px-gutter-md py-2 rounded-md text-on-surface-variant hover:bg-surface-container text-body-sm">Integrazioni</a>
+        <a href="#sito" class="px-gutter-md py-2 rounded-md text-on-surface-variant hover:bg-surface-container text-body-sm">Sito web</a>
+        <a href="#sicurezza" class="px-gutter-md py-2 rounded-md text-on-surface-variant hover:bg-surface-container text-body-sm">Sicurezza e privacy</a>
+      </nav>
+
+      <!-- SETTINGS CONTENT -->
+      <div class="flex-1 flex flex-col gap-gutter-lg min-w-0">
+        <!-- AZIENDA -->
+        <section id="azienda" class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <div><h1 class="font-headline text-title-lg text-on-surface">Dati aziendali</h1><p class="text-body-sm text-on-surface-variant">Informazioni fiscali visualizzate nel footer del sito e nei preventivi</p></div>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-cool-blue-deep text-on-cool-blue-deep font-headline text-label-sm">Salva modifiche</button>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md">
+            <div><label class="block text-label-sm font-headline mb-1">Ragione sociale</label><input type="text" value="Klimatica S.r.l." class="w-full rounded-md border border-outline-variant text-body-sm"></div>
+            <div><label class="block text-label-sm font-headline mb-1">P.IVA</label><input type="text" value="02489120204" class="w-full rounded-md border border-outline-variant text-body-sm font-mono"></div>
+            <div><label class="block text-label-sm font-headline mb-1">Codice Fiscale</label><input type="text" value="02489120204" class="w-full rounded-md border border-outline-variant text-body-sm font-mono"></div>
+            <div><label class="block text-label-sm font-headline mb-1">REA</label><input type="text" value="MN-268410" class="w-full rounded-md border border-outline-variant text-body-sm font-mono"></div>
+            <div><label class="block text-label-sm font-headline mb-1">Capitale Sociale</label><input type="text" value="€ 150.000 i.v." class="w-full rounded-md border border-outline-variant text-body-sm"></div>
+            <div><label class="block text-label-sm font-headline mb-1">PEC</label><input type="email" value="klimatica@pec.it" class="w-full rounded-md border border-outline-variant text-body-sm font-mono"></div>
+          </div>
+          <div class="flex items-center gap-gutter-md pt-2">
+            <span class="w-12 h-12 rounded-md bg-gradient-to-br from-cool-blue to-warm-orange flex items-center justify-center text-on-navy"><span class="material-symbols-outlined text-headline-md" aria-hidden="true">thermostat</span></span>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-outline-variant font-headline text-label-sm">Carica nuovo logo</button>
+          </div>
+        </section>
+
+        <!-- NOTIFICHE + INTEGRAZIONI + SICUREZZA -->
+        <div class="grid grid-cols-2 gap-gutter-lg">
+          <!-- Notifiche -->
+          <section id="notifiche" class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-md text-on-surface">Notifiche &amp; Avvisi (Email / WhatsApp)</h2>
+            <label class="flex items-center justify-between py-1.5 border-b border-outline-variant"><span class="text-body-sm">Scorte basse (soglia default: 5 pz)</span><input type="checkbox" checked class="rounded border-outline text-cool-blue-deep"></label>
+            <label class="flex items-center justify-between py-1.5 border-b border-outline-variant"><span class="text-body-sm">Prodotto esaurito</span><input type="checkbox" checked class="rounded border-outline text-cool-blue-deep"></label>
+            <label class="flex items-center justify-between py-1.5 border-b border-outline-variant"><span class="text-body-sm">Nuovo lead dal sito o Ads</span><input type="checkbox" checked class="rounded border-outline text-cool-blue-deep"></label>
+            <label class="flex items-center justify-between py-1.5"><span class="text-body-sm">Pronto Intervento urgente</span><input type="checkbox" checked class="rounded border-outline text-cool-blue-deep"></label>
+          </section>
+
+          <!-- Integrazioni -->
+          <section id="integrazioni" class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-title-md text-on-surface">Integrazioni</h2>
+            <div class="flex items-center justify-between py-1 text-body-sm"><span>Google Business Profile</span><span class="px-2 py-0.5 rounded-full bg-status-ok-bg text-on-status-ok-bg text-label-sm font-headline">Connesso</span></div>
+            <div class="flex items-center justify-between py-1 text-body-sm"><span>Google Places Reviews (4,7★)</span><span class="px-2 py-0.5 rounded-full bg-status-ok-bg text-on-status-ok-bg text-label-sm font-headline">Connesso</span></div>
+            <div class="flex items-center justify-between py-1 text-body-sm"><span>Resend Email Transazionale</span><span class="px-2 py-0.5 rounded-full bg-status-ok-bg text-on-status-ok-bg text-label-sm font-headline">Connesso</span></div>
+            <div class="flex items-center justify-between py-1 text-body-sm"><span>WhatsApp Business API</span><span class="px-2 py-0.5 rounded-full bg-status-ok-bg text-on-status-ok-bg text-label-sm font-headline">Connesso</span></div>
+            <div class="flex items-center justify-between py-1 text-body-sm"><span>Google Analytics 4 (GA4)</span><span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-headline">Disconnesso</span></div>
+          </section>
+        </div>
+
+        <!-- Sicurezza e Privacy -->
+        <section id="sicurezza" class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-title-md text-on-surface">Sicurezza e privacy (GDPR)</h2>
+            <p class="text-body-sm text-on-surface-variant">2FA obbligatoria per Admin · Conservazione dati clienti: 10 anni · Registro accessi attivo</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-outline-variant font-headline text-label-sm">Audit log</button>
+            <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-outline-variant font-headline text-label-sm">Esporta / Elimina dati</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+
+
+</body></html>

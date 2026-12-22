@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Accedi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#0A1628',
+        'on-navy': '#FFFFFF',
+        'navy-elevated': '#101C2E',
+        'navy-surface': '#16243A',
+        'navy-border': '#253144',
+        'cool-blue': '#2E8BFF',
+        'cool-blue-tint': '#ECF0FF',
+        'cool-blue-deep': '#005DB7',
+        'on-cool-blue-deep': '#FFFFFF',
+        'warm-orange': '#FF7A1A',
+        'warm-orange-tint': '#FFEDE5',
+        'warm-orange-deep': '#9C4500',
+        'on-warm-orange-deep': '#FFFFFF',
+        'pronto-red': '#E11D48',
+        'on-pronto-red': '#FFFFFF',
+        'white': '#FFFFFF',
+        'light-gray': '#F3F5F8',
+        'surface': '#FFFFFF',
+        'on-surface': '#0A1628',
+        'surface-container': '#F3F5F8',
+        'on-surface-container': '#0A1628',
+        'surface-container-high': '#E6EBF2',
+        'on-surface-variant': '#3C475B',
+        'outline': '#6C778E',
+        'outline-variant': '#DDE2F2',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning-container': '#FFEDE5',
+        'on-warning-container': '#773300',
+        'neutral-container': '#ECF0FF',
+        'on-neutral-container': '#3C475B',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'on-status-ok-bg': '#14532D',
+        'status-low': '#F59E0B',
+        'status-low-bg': '#FEF3C7',
+        'on-status-low-bg': '#78350F',
+        'status-out': '#DC2626',
+        'on-status-out': '#FFFFFF',
+        'status-out-bg': '#FEE2E2',
+        'on-status-out-bg': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-navy text-on-navy font-body antialiased min-h-[884px] flex flex-col justify-between p-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <main class="flex-1 flex flex-col justify-center gap-gutter-xl">
+    <!-- Brand -->
+    <div class="flex flex-col items-center text-center gap-gutter-sm">
+      <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-cool-blue to-warm-orange flex items-center justify-center text-on-navy shadow-lg">
+        <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">thermostat</span>
+      </div>
+      <div>
+        <h1 class="font-headline text-headline-lg-mobile text-on-navy">Klimatica Tecnici</h1>
+        <p class="text-body-sm text-on-navy/75 mt-1">App operativa squadre Mantova e Verona</p>
+      </div>
+    </div>
+
+    <!-- Login Card -->
+    <form class="bg-navy-elevated border border-navy-border rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+      <div>
+        <label for="tech-id" class="block font-headline text-label-lg text-on-navy mb-1.5">Telefono o Email aziendale</label>
+        <input id="tech-id" type="text" value="luca.bianchi@klimatica.it" class="w-full min-h-[48px] px-gutter-md rounded-md bg-navy-surface border border-navy-border text-body-md text-on-navy placeholder:text-on-navy/50 focus:border-cool-blue focus:ring-cool-blue">
+      </div>
+
+      <div>
+        <label for="tech-pin" class="block font-headline text-label-lg text-on-navy mb-1.5">PIN personale (4 cifre)</label>
+        <input id="tech-pin" type="password" inputmode="numeric" maxlength="4" value="4829" class="w-full min-h-[48px] px-gutter-md rounded-md bg-navy-surface border border-navy-border text-headline-md font-mono tracking-widest text-on-navy focus:border-cool-blue focus:ring-cool-blue">
+      </div>
+
+      <label class="inline-flex items-center gap-gutter-sm min-h-[48px] cursor-pointer">
+        <input type="checkbox" checked class="w-5 h-5 rounded border-navy-border bg-navy-surface text-cool-blue-deep focus:ring-cool-blue">
+        <span class="text-body-md text-on-navy/90">Ricordami su questo dispositivo</span>
+      </label>
+
+      <button type="button" class="w-full min-h-[52px] rounded-full bg-gradient-to-r from-cool-blue-deep to-warm-orange-deep text-on-cool-blue-deep font-headline text-title-md shadow-md hover:opacity-95">
+        Accedi
+      </button>
+    </form>
+  </main>
+
+  <footer class="text-center pt-gutter-md">
+    <p class="text-label-sm text-on-navy/60">Supporto sede centrale · 0376 894 210</p>
+  </footer>
+
+
+
+</body></html>

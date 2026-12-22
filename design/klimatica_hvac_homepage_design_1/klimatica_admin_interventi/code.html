@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Interventi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0B3D91',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#002C71',
+        'primary-container': '#E8F2FF',
+        'on-primary-container': '#0B3D91',
+        'ice-blue': '#E8F2FF',
+        'on-ice-blue': '#0F172A',
+        'cyan-accent': '#00B4D8',
+        'on-cyan-accent': '#001F27',
+        'cyan-tint': '#DBF5FF',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#3F465C',
+        'on-surface-subtle': '#565E74',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-tint': '#E8F8EE',
+        'on-success-tint': '#005320',
+        'warning': '#F59E0B',
+        'on-warning': '#291800',
+        'warning-tint': '#FEF3C7',
+        'on-warning-tint': '#92400E',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-tint': '#FEE2E2',
+        'on-danger-tint': '#991B1B',
+        'star-gold': '#F59E0B',
+        'dark-surface': '#0F172A',
+        'dark-surface-card': '#1E293B',
+        'dark-surface-subtle': '#283548',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-muted': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#001947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-subtle text-on-surface font-body antialiased min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- SHARED LEFT SIDEBAR (Interventi active) -->
+    <aside class="w-[240px] shrink-0 bg-surface border-r border-outline-subtle flex flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-4 flex flex-col gap-6">
+        <div class="flex items-center justify-between px-2 pt-1">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-md bg-primary flex items-center justify-center text-on-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                <circle cx="12" cy="12" r="3" fill="#00B4D8"></circle>
+              </svg>
+            </span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Klimatica</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-ice-blue text-primary">Admin</span>
+        </div>
+
+        <nav aria-label="Menu gestionale" class="flex flex-col gap-1">
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label text-label-md">Panoramica</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label text-label-md">Magazzino</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-ice-blue text-primary"><span class="material-symbols-outlined text-[20px]">build</span><span class="font-label text-label-md">Interventi</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="font-label text-label-md">Planning</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">group</span><span class="font-label text-label-md">Lead</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">local_offer</span><span class="font-label text-label-md">Offerte</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">badge</span><span class="font-label text-label-md">Staff</span></a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-on-surface-muted hover:bg-surface-subtle"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label text-label-md">Impostazioni</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline-subtle">
+        <div class="bg-surface-subtle rounded-md p-3 border border-outline-subtle">
+          <span class="font-label text-label-sm text-on-surface block">Sedi operative</span>
+          <span class="font-body text-body-sm text-on-surface-muted">Mantova · Verona</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN COLUMN -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- TOP BAR -->
+      <header class="h-16 bg-surface border-b border-outline-subtle px-6 flex items-center justify-between gap-4 shrink-0">
+        <div class="relative w-96">
+          <span class="material-symbols-outlined text-[18px] text-on-surface-subtle absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input type="search" placeholder="Cerca N° intervento, cliente, indirizzo..." aria-label="Ricerca interventi" class="w-full pl-9 pr-4 py-2 rounded-md bg-surface-subtle border border-outline-subtle text-body-sm text-on-surface placeholder:text-on-surface-subtle focus:border-primary focus:ring-0">
+        </div>
+        <div class="flex items-center gap-4 shrink-0">
+          <div class="inline-flex items-center rounded-md bg-surface-subtle p-1 border border-outline-subtle">
+            <button type="button" class="px-3 py-1.5 rounded-sm bg-surface text-primary shadow-sm font-label text-label-sm">Tutte le sedi</button>
+            <button type="button" class="px-3 py-1.5 rounded-sm text-on-surface-muted font-label text-label-sm">Mantova</button>
+            <button type="button" class="px-3 py-1.5 rounded-sm text-on-surface-muted font-label text-label-sm">Verona</button>
+          </div>
+          <button type="button" aria-label="Notifiche (3)" class="relative w-10 h-10 rounded-md bg-surface-subtle border border-outline-subtle flex items-center justify-center text-on-surface-muted">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span class="font-label text-label-sm absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-danger text-on-danger flex items-center justify-center tabular-nums">3</span>
+          </button>
+          <div class="flex items-center gap-2.5 pl-2 border-l border-outline-subtle">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">AL</div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-on-surface">Andrea Lombardi</span>
+              <span class="font-label text-label-sm text-on-surface-subtle">Responsabile</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN + RIGHT DRAWER -->
+      <div class="flex-1 flex min-w-0">
+        <main class="flex-1 min-w-0 p-6 flex flex-col gap-5">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Interventi</h1>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Monitoraggio lavori sul campo, verbali firmati e scarico materiali</p>
+            </div>
+            <button type="button" class="inline-flex items-center gap-1.5 min-h-10 px-4 py-2 rounded-md bg-primary text-on-primary hover:bg-primary-hover shadow-sm">
+              <span class="material-symbols-outlined text-[18px]">add</span>
+              <span class="font-label text-label-md">Nuovo intervento</span>
+            </button>
+          </div>
+
+          <!-- Tabs + Filters -->
+          <div class="flex flex-wrap items-center justify-between gap-3 bg-surface rounded-lg border border-outline-subtle p-3">
+            <div class="flex items-center gap-1.5">
+              <button type="button" class="px-3.5 py-2 rounded-md bg-primary text-on-primary font-label text-label-md">Oggi</button>
+              <button type="button" class="px-3.5 py-2 rounded-md text-on-surface-muted hover:bg-surface-subtle font-label text-label-md">Programmati</button>
+              <button type="button" class="px-3.5 py-2 rounded-md text-on-surface-muted hover:bg-surface-subtle font-label text-label-md">Completati</button>
+              <button type="button" class="px-3.5 py-2 rounded-md text-on-surface-muted hover:bg-surface-subtle font-label text-label-md">Con problemi</button>
+            </div>
+            <div class="flex items-center gap-2">
+              <select aria-label="Tecnico" class="rounded-md border border-outline-subtle bg-surface-subtle text-label-md py-2 pl-3 pr-8"><option>Tecnico: Tutti</option><option>Luca B.</option><option>Marco R.</option></select>
+              <select aria-label="Tipo" class="rounded-md border border-outline-subtle bg-surface-subtle text-label-md py-2 pl-3 pr-8"><option>Tipo: Tutti</option><option>Installazione</option><option>Riparazione</option><option>Manutenzione</option><option>Pronto Intervento</option></select>
+              <select aria-label="Periodo" class="rounded-md border border-outline-subtle bg-surface-subtle text-label-md py-2 pl-3 pr-8"><option>14 Dic 2026</option><option>Questa settimana</option></select>
+            </div>
+          </div>
+
+          <!-- Table -->
+          <div class="bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-subtle bg-surface-subtle text-on-surface-subtle">
+                  <th class="py-3 px-3 font-label text-label-sm">N°</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Data/ora</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Cliente</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Indirizzo/città</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Tipo</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Tecnico</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Stato</th>
+                  <th class="py-3 px-3 font-label text-label-sm">Materiale</th>
+                  <th class="py-3 px-3 font-label text-label-sm text-right">Azioni</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-subtle">
+                <tr class="bg-ice-blue/50">
+                  <td class="py-3 px-3 font-label text-label-md text-primary tabular-nums">#1042</td>
+                  <td class="py-3 px-3 font-body text-body-sm tabular-nums">14/12 · 08:30</td>
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface">Famiglia Rossi</td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Via Roma 12, Mantova</td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm">Installazione</span></td>
+                  <td class="py-3 px-3"><div class="flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-primary text-on-primary text-label-sm flex items-center justify-center">LB</span><span class="font-body text-body-sm">Luca</span></div></td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span></td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">MSZ-LN 12k</td>
+                  <td class="py-3 px-3 text-right"><button type="button" class="font-label text-label-sm text-primary">Aperto</button></td>
+                </tr>
+                <tr class="hover:bg-surface-subtle">
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface tabular-nums">#1048</td>
+                  <td class="py-3 px-3 font-body text-body-sm tabular-nums">14/12 · 11:00</td>
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface">Bar Centrale</td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Corso Cavour 4, Verona</td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Manutenzione</span></td>
+                  <td class="py-3 px-3"><div class="flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-ice-blue text-primary text-label-sm flex items-center justify-center">MR</span><span class="font-body text-body-sm">Marco</span></div></td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-ice-blue text-primary font-label text-label-sm">In corso</span></td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Kit filtri</td>
+                  <td class="py-3 px-3 text-right"><button type="button" class="font-label text-label-sm text-on-surface-muted hover:text-primary">Dettagli</button></td>
+                </tr>
+                <tr class="hover:bg-surface-subtle">
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface tabular-nums">#1049</td>
+                  <td class="py-3 px-3 font-body text-body-sm tabular-nums">14/12 · 14:30</td>
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface">Sig.ra Bianchi</td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Via Mameli 18, Verona</td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-danger-tint text-on-danger-tint font-label text-label-sm">Pronto Intervento</span></td>
+                  <td class="py-3 px-3"><div class="flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-ice-blue text-primary text-label-sm flex items-center justify-center">GV</span><span class="font-body text-body-sm">Giulia</span></div></td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-cyan-tint text-on-cyan-accent font-label text-label-sm">In viaggio</span></td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Valvola 3 vie</td>
+                  <td class="py-3 px-3 text-right"><button type="button" class="font-label text-label-sm text-on-surface-muted hover:text-primary">Dettagli</button></td>
+                </tr>
+                <tr class="hover:bg-surface-subtle">
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface tabular-nums">#1046</td>
+                  <td class="py-3 px-3 font-body text-body-sm tabular-nums">14/12 · 10:30</td>
+                  <td class="py-3 px-3 font-label text-label-md text-on-surface">Cond. Gonzaga</td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Via Verdi 9, Suzzara</td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-warning-tint text-on-warning-tint font-label text-label-sm">Riparazione</span></td>
+                  <td class="py-3 px-3"><div class="flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-ice-blue text-primary text-label-sm flex items-center justify-center">AK</span><span class="font-body text-body-sm">Ahmed</span></div></td>
+                  <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full bg-danger-tint text-on-danger-tint font-label text-label-sm">Problema</span></td>
+                  <td class="py-3 px-3 font-body text-body-sm text-on-surface-muted">Scheda inverter</td>
+                  <td class="py-3 px-3 text-right"><button type="button" class="font-label text-label-sm text-on-surface-muted hover:text-primary">Dettagli</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+
+        <!-- RIGHT DRAWER OPEN ON #1042 -->
+        <aside aria-label="Dettaglio intervento #1042" class="w-[360px] shrink-0 bg-surface border-l border-outline-subtle p-5 flex flex-col gap-4">
+          <div class="flex items-start justify-between">
+            <div>
+              <span class="font-label text-label-sm text-primary uppercase">Intervento #1042</span>
+              <h2 class="font-headline text-title-lg text-on-surface">Famiglia Rossi</h2>
+              <p class="font-body text-body-sm text-on-surface-muted">Via Roma 12, Mantova · 348 123 4567</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-success-tint text-on-success-tint font-label text-label-sm">Completata</span>
+          </div>
+
+          <!-- Photos Before / After -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface">Foto prima / dopo</span>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="relative rounded-md overflow-hidden border border-outline-subtle h-20">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnitiA9NjjNDOFj0haa2zEWVybPl0gubL1mDYjxpx99xV8gwp-zV2-hOAkUv7w5E2UjE3NUrG-I_RgtRH1xNJlSnJhTz0jT8l0w_RvWDP235nCeNzwatH77zk2p6RsTPAehHLGElHHBMB8Vcp9InkIv5HHpOnhgMXME5DWuThwOyRhkGpKceB5fTLPEdvvusG_b5-N3brmIjfV3ntPffbDt2VsSadvOmZwQ6az17dBDlrJfPElPMVNuQ" alt="Prima" class="w-full h-full object-cover">
+                <span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded-sm bg-on-surface/80 text-surface font-label text-label-sm">Prima</span>
+              </div>
+              <div class="relative rounded-md overflow-hidden border border-outline-subtle h-20">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrASMrJezJbJVLyVlS18RcH8vYQbkfOx-SUnOvyPUn09Aco2kjCiaGDgmmVZtHHDdESOqoRliC0x6Mg1jlHqNc9vnD8lNHtbmCJo5QLzhouK9K9kHCPbFzpYE86UaMe0gkdpCNn7Yddr1KYhRz9STRYfmQ1-Pc2WBT3DabOgiRi8OctVq0glHep-kk_Rc_wzn6ISGMI7cUuvtMSewiWyvoRRMSdRUtomU60D5ydjSuDNyEV8bBGJt_8MnP2r2tfS" alt="Dopo" class="w-full h-full object-cover">
+                <span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Dopo</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Materials Used -->
+          <div class="bg-surface-subtle rounded-md border border-outline-subtle p-3 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface">Materiali utilizzati</span>
+              <span class="font-label text-label-sm text-on-success-tint">Magazzino aggiornato ✓</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-muted">1x Mitsubishi MSZ-LN 12k · 5m tubo rame · 1x staffa</p>
+          </div>
+
+          <!-- Report & Signature -->
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Rapporto tecnico (Luca B.)</span>
+            <p class="font-body text-body-sm text-on-surface-muted bg-surface-subtle p-3 rounded-md border border-outline-subtle">
+              Installazione completata, prova di tenuta e vuoto OK. Prima accensione eseguita.
+            </p>
+          </div>
+
+          <div class="flex items-center justify-between bg-surface-subtle rounded-md border border-outline-subtle p-3">
+            <div>
+              <span class="font-label text-label-sm text-on-surface block">Firma del cliente</span>
+              <span class="font-label text-label-sm text-on-success-tint">Recensione richiesta ✓</span>
+            </div>
+            <svg viewBox="0 0 120 40" class="w-24 h-8" aria-label="Anteprima firma"><path d="M8,28 C22,10 38,34 56,18 C72,6 86,30 112,18" fill="none" stroke="#0B3D91" stroke-width="2" stroke-linecap="round"></path></svg>
+          </div>
+
+          <!-- Activity Log -->
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-on-surface">Registro attività</span>
+            <div class="flex flex-col gap-1.5 font-body text-body-sm text-on-surface-muted">
+              <p class="tabular-nums">12:18 · Chiuso e firmato da Luca B.</p>
+              <p class="tabular-nums">08:42 · Inizio lavori sul posto</p>
+              <p class="tabular-nums">08:15 · Partenza dalla sede di Mantova</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>

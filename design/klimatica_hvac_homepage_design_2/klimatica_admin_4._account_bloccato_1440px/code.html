@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Admin — Account bloccato</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FAF6F0',
+        'on-warm-cream': '#2B2B2B',
+        'sand': '#EADBC8',
+        'on-sand': '#2B2B2B',
+        'sand-soft': '#FEEEDB',
+        'sand-border': '#D3C4B2',
+        'surface-warm-white': '#FEFCF9',
+        'surface-cream-soft': '#F4F0EA',
+        'deep-teal': '#1F4E5F',
+        'on-deep-teal': '#FFFFFF',
+        'teal-dark': '#003545',
+        'on-teal-dark': '#FFFFFF',
+        'teal-soft': '#DFF4FF',
+        'on-teal-soft': '#001F29',
+        'teal-mid': '#376476',
+        'terracotta-orange': '#E2683C',
+        'on-terracotta': '#390C00',
+        'terracotta-soft': '#FFEDE8',
+        'on-terracotta-soft': '#5C1900',
+        'terracotta-dark': '#832700',
+        'charcoal-text': '#2B2B2B',
+        'text-muted': '#5F5E5E',
+        'whatsapp-green': '#1E7E45',
+        'on-whatsapp': '#FFFFFF',
+        'star-amber': '#B45309',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'status-ok-text': '#15803D',
+        'status-warn': '#F59E0B',
+        'status-warn-bg': '#FEF3C7',
+        'status-warn-text': '#92400E',
+        'status-err': '#DC2626',
+        'status-err-bg': '#FEE2E2',
+        'status-err-text': '#B91C1C',
+        'status-info': '#2563EB',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1D4ED8',
+        'admin-bg': '#F8FAFC',
+        'admin-surface': '#FFFFFF',
+        'admin-border': '#E2E8F0',
+        'admin-muted': '#64748B',
+        'dark-bg': '#0F172A',
+        'dark-surface': '#1E293B',
+        'dark-border': '#334155',
+        'dark-text': '#F8FAFC',
+        'dark-muted': '#94A3B8',
+        'dark-ok-bg': '#052E16',
+        'dark-ok-text': '#86EFAC',
+        'dark-info-bg': '#172554',
+        'dark-info-text': '#93C5FD',
+        'dark-warn-bg': '#451A03',
+        'dark-warn-text': '#FCD34D',
+        'dark-err-bg': '#450A0A',
+        'dark-err-text': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-admin-bg text-charcoal-text font-body antialiased min-h-[1024px] grid grid-cols-1 lg:grid-cols-2" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- LEFT BRAND PANEL -->
+  <aside class="bg-deep-teal text-on-deep-teal p-12 flex flex-col justify-between gap-gutter-xl min-h-[1024px] border-r border-teal-dark" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex items-center gap-gutter-sm">
+      <span class="w-10 h-10 rounded-DEFAULT bg-terracotta-orange text-on-terracotta flex items-center justify-center shrink-0">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5"></path>
+          <path d="M5.5 9.5V20h13V9.5"></path>
+          <path d="M9.5 14.5c1-1.5 2-1.5 3 0s2 1.5 3 0"></path>
+        </svg>
+      </span>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-lg text-on-deep-teal leading-tight" data-design-text-token="title-lg">Klimatica</span>
+        <span class="font-label text-label-sm text-teal-soft" data-design-text-token="label-sm">Gestionale</span>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-gutter-lg max-w-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-headline-lg text-on-deep-teal text-balance" data-design-text-token="headline-lg">
+          Gestionale Klimatica – Magazzino, interventi e lead in un unico posto
+        </h1>
+        <p class="font-body text-body-md text-teal-soft text-pretty" data-design-text-token="body-md">
+          Controllo operativo per le sedi di Mantova e Verona: disponibilità prodotti, pianificazione squadre e richieste clienti.
+        </p>
+      </div>
+
+      <figure class="rounded-md overflow-hidden border border-teal-mid bg-teal-dark">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg9byPakFhqioea6reJwYimLbmq8B1Q6Vxs_DyZrLVPdaQqg4dp9aLsrdv_AEptkehVUK6novkRLkdd7R6WGc6J-whk6obeb9wK2lXDHa_LehLKLRm3PaSC8mgpN6yh5Qj54pEuBTfvQthaHkqiBs9kSgf2sy3XXLtNssR26vI1Zz7o0IbjlHH4AIKh4iYmyyQmzIpQ0u2HSgL05KQRTyk4zRhxdsgdr1HQHp7a7p3fen5KzCj8R5_dg" alt="Climatizzatore installato in un&#39;abitazione a Mantova" class="w-full h-64 object-cover">
+        <figcaption class="px-gutter-md py-3 flex items-center justify-between gap-gutter-sm bg-teal-dark">
+          <span class="font-label text-label-sm text-teal-soft" data-design-text-token="label-sm">Installazione certificata F-gas · Mantova</span>
+          <span class="font-label text-label-sm text-on-deep-teal" data-design-text-token="label-sm">Sedi MN · VR</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <footer class="flex items-center justify-between border-t border-teal-mid pt-gutter-md">
+      <span class="font-body text-body-sm text-teal-soft" data-design-text-token="body-sm">© Klimatica S.r.l.</span>
+      <span class="font-label text-label-sm text-teal-soft" data-design-text-token="label-sm">Mantova · Verona</span>
+    </footer>
+  </aside>
+
+  <!-- RIGHT LOCKED PANEL -->
+  <main class="bg-admin-bg p-12 flex items-center justify-center min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full max-w-md bg-admin-surface border border-admin-border rounded-md p-8 shadow-sm flex flex-col gap-gutter-lg text-center items-center">
+
+      <span class="w-14 h-14 rounded-full bg-status-err-bg text-status-err-text flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">warning</span>
+      </span>
+
+      <header class="flex flex-col gap-gutter-xs">
+        <h2 class="font-headline text-headline-md text-deep-teal" data-design-text-token="headline-md">Account bloccato</h2>
+        <p class="font-body text-body-md text-charcoal-text text-pretty" data-design-text-token="body-md">
+          Troppi tentativi. Riprova tra 15 minuti o contatta l&#39;amministratore.
+        </p>
+      </header>
+
+      <div class="w-full rounded-sm bg-admin-bg border border-admin-border px-gutter-md py-3 flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md text-admin-muted" aria-hidden="true">support_agent</span>
+        <span class="font-label text-label-sm text-admin-muted" data-design-text-token="label-sm">Assistenza interna: uffici@klimatica.it · 389 182 2807</span>
+      </div>
+
+      <a href="../admin-login/AdminLogin.html" class="w-full min-h-12 rounded-sm bg-deep-teal text-on-deep-teal font-label text-label-lg flex items-center justify-center gap-gutter-sm hover:opacity-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-deep-teal focus-visible:ring-offset-2 transition-opacity duration-state-change">
+        <span data-design-text-token="label-lg">Torna al login</span>
+      </a>
+
+      <div class="flex items-center justify-center gap-gutter-xs text-admin-muted">
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>
+        <span class="font-label text-label-sm text-admin-muted" data-design-text-token="label-sm">Connessione protetta · Accesso registrato</span>
+      </div>
+    </div>
+  </main>
+
+
+
+</body></html>

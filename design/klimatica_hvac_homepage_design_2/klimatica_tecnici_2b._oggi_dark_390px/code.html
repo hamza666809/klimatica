@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="it"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klimatica Tecnici — Oggi (Modalità Scura)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#FAF6F0',
+        'on-warm-cream': '#2B2B2B',
+        'sand': '#EADBC8',
+        'on-sand': '#2B2B2B',
+        'sand-soft': '#FEEEDB',
+        'sand-border': '#D3C4B2',
+        'surface-warm-white': '#FEFCF9',
+        'surface-cream-soft': '#F4F0EA',
+        'deep-teal': '#1F4E5F',
+        'on-deep-teal': '#FFFFFF',
+        'teal-dark': '#003545',
+        'on-teal-dark': '#FFFFFF',
+        'teal-soft': '#DFF4FF',
+        'on-teal-soft': '#001F29',
+        'teal-mid': '#376476',
+        'terracotta-orange': '#E2683C',
+        'on-terracotta': '#390C00',
+        'terracotta-soft': '#FFEDE8',
+        'on-terracotta-soft': '#5C1900',
+        'terracotta-dark': '#832700',
+        'charcoal-text': '#2B2B2B',
+        'text-muted': '#5F5E5E',
+        'whatsapp-green': '#1E7E45',
+        'on-whatsapp': '#FFFFFF',
+        'star-amber': '#B45309',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'status-ok': '#16A34A',
+        'status-ok-bg': '#DCFCE7',
+        'status-ok-text': '#15803D',
+        'status-warn': '#F59E0B',
+        'status-warn-bg': '#FEF3C7',
+        'status-warn-text': '#92400E',
+        'status-err': '#DC2626',
+        'status-err-bg': '#FEE2E2',
+        'status-err-text': '#B91C1C',
+        'status-info': '#2563EB',
+        'status-info-bg': '#DBEAFE',
+        'status-info-text': '#1D4ED8',
+        'admin-bg': '#F8FAFC',
+        'admin-surface': '#FFFFFF',
+        'admin-border': '#E2E8F0',
+        'admin-muted': '#64748B',
+        'dark-bg': '#0F172A',
+        'dark-surface': '#1E293B',
+        'dark-border': '#334155',
+        'dark-text': '#F8FAFC',
+        'dark-muted': '#94A3B8',
+        'dark-ok-bg': '#052E16',
+        'dark-ok-text': '#86EFAC',
+        'dark-info-bg': '#172554',
+        'dark-info-text': '#93C5FD',
+        'dark-warn-bg': '#451A03',
+        'dark-warn-text': '#FCD34D',
+        'dark-err-bg': '#450A0A',
+        'dark-err-text': '#FCA5A5',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-bg text-dark-text font-body antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- TOP GREETING & PROGRESS (DARK) -->
+  <header class="bg-dark-surface border-b border-dark-border px-gutter-md pt-gutter-lg pb-gutter-lg rounded-b-xl">
+    <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+      <div class="flex flex-col">
+        <span class="font-label text-label-sm text-dark-muted" data-design-text-token="label-sm">Lunedì 14 dicembre · Modalità scura</span>
+        <h1 class="font-headline text-headline-lg-mobile text-dark-text" data-design-text-token="headline-lg-mobile">Buongiorno Luca</h1>
+      </div>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3cU0Yumrj6D4KteEiqi0ovxw4rYqF7NrzrFStSdLHiZmUAQMt6Vl3AbXFtjcoFY6vnUaiqMtQAVnAA59MR_c-V_BB_saNWcm87t7_8nhb-EqUc80h1W4ab_GZqgP35fJzCMDoZtFMcVAwR7L-z9bu0IEN1-uwAN714ACx3ZaDqBt24R9rIsmNQrkIx2bzNhdH8h5XfcXfEdlpVTbG4_s_qV_1szLT-KGBwPTX7UHwor2K" alt="Luca" class="w-12 h-12 rounded-full object-cover border-2 border-terracotta-orange shrink-0">
+    </div>
+
+    <div class="rounded-DEFAULT bg-dark-bg border border-dark-border p-gutter-md flex flex-col gap-gutter-xs">
+      <div class="flex items-center justify-between">
+        <span class="font-label text-label-md text-dark-text tabular-nums" data-design-text-token="label-md">2 di 5 interventi completati</span>
+        <span class="font-label text-label-sm text-terracotta-orange tabular-nums" data-design-text-token="label-sm">40%</span>
+      </div>
+      <div class="w-full h-2.5 rounded-full bg-dark-border overflow-hidden">
+        <div class="h-full w-2/5 rounded-full bg-terracotta-orange"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- JOB LIST (DARK) -->
+  <main class="flex-1 px-gutter-md py-gutter-lg flex flex-col gap-gutter-md pb-24">
+
+    <!-- Job 1: Completata -->
+    <article class="rounded-xl bg-dark-surface border border-dark-border p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="font-title text-title-md text-dark-text tabular-nums" data-design-text-token="title-md">08:30</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-dark-info-bg text-dark-info-text font-label text-label-sm" data-design-text-token="label-sm">Installazione</span>
+        </div>
+        <div class="flex items-center gap-1 text-dark-ok-text">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Completata</span>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-title text-title-lg text-dark-text" data-design-text-token="title-lg">Famiglia Rossi</h2>
+          <p class="font-body text-body-sm text-dark-muted" data-design-text-token="body-sm">Via Roma 12, Mantova · Daikin Dual Split 9+12 BTU</p>
+        </div>
+        <span class="material-symbols-outlined text-dark-muted shrink-0" aria-hidden="true">chevron_right</span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <a href="tel:3481122334" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-dark-bg border border-dark-border text-dark-text font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Chiama</span>
+        </a>
+        <a href="#naviga" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-dark-bg border border-dark-border text-dark-text font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+          <span data-design-text-token="label-md">Naviga</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Job 2: In corso -->
+    <article class="rounded-xl bg-dark-surface border-2 border-dark-info-text p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="font-title text-title-md text-dark-text tabular-nums" data-design-text-token="title-md">11:00</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-dark-ok-bg text-dark-ok-text font-label text-label-sm" data-design-text-token="label-sm">Manutenzione</span>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-dark-info-bg text-dark-info-text font-label text-label-sm" data-design-text-token="label-sm">In corso</span>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-title text-title-lg text-dark-text" data-design-text-token="title-lg">Bar Centrale</h2>
+          <p class="font-body text-body-sm text-dark-muted" data-design-text-token="body-sm">Corso Porta Nuova 8, Verona · Controllo annuale</p>
+        </div>
+        <span class="material-symbols-outlined text-dark-info-text shrink-0" aria-hidden="true">chevron_right</span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <a href="tel:0458001122" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-dark-bg border border-dark-border text-dark-text font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Chiama</span>
+        </a>
+        <a href="#naviga" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-terracotta-orange text-on-terracotta font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+          <span data-design-text-token="label-md">Naviga</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Job 3: Pronto Intervento -->
+    <article class="rounded-xl bg-dark-err-bg border-2 border-status-err p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="font-title text-title-md text-dark-err-text tabular-nums" data-design-text-token="title-md">14:30</span>
+          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-status-err text-on-deep-teal font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">emergency</span>
+            <span data-design-text-token="label-sm">Pronto Intervento</span>
+          </span>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-dark-bg text-dark-err-text font-label text-label-sm" data-design-text-token="label-sm">Da fare</span>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-0.5">
+          <h2 class="font-title text-title-lg text-dark-text" data-design-text-token="title-lg">Sig.ra Bianchi</h2>
+          <p class="font-body text-body-sm text-dark-err-text" data-design-text-token="body-sm">Via Mazzini 19, Mantova · Caldaia in blocco</p>
+        </div>
+        <span class="material-symbols-outlined text-dark-err-text shrink-0" aria-hidden="true">chevron_right</span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <a href="tel:3395544332" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-dark-bg text-dark-err-text font-label text-label-md border border-status-err">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Chiama</span>
+        </a>
+        <a href="#naviga" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-xs rounded-DEFAULT bg-status-err text-on-deep-teal font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+          <span data-design-text-token="label-md">Naviga</span>
+        </a>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- BOTTOM TAB BAR (DARK) -->
+  <nav aria-label="Menu principale" class="fixed bottom-0 inset-x-0 z-40 bg-dark-surface border-t border-dark-border">
+    <div class="grid grid-cols-4">
+      <a href="#" class="min-h-[60px] flex flex-col items-center justify-center gap-0.5 text-terracotta-soft font-label text-label-sm">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm">Oggi</span>
+      </a>
+      <a href="#" class="min-h-[60px] flex flex-col items-center justify-center gap-0.5 text-dark-muted font-label text-label-sm">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-sm">Settimana</span>
+      </a>
+      <a href="#" class="min-h-[60px] flex flex-col items-center justify-center gap-0.5 text-dark-muted font-label text-label-sm">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+        <span data-design-text-token="label-sm">Magazzino</span>
+      </a>
+      <a href="#" class="min-h-[60px] flex flex-col items-center justify-center gap-0.5 text-dark-muted font-label text-label-sm">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm">Profilo</span>
+      </a>
+    </div>
+  </nav>
+
+
+
+</body></html>
